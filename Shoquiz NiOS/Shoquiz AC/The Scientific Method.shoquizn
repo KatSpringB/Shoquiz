@@ -1,0 +1,32 @@
+{
+    "title": "The Scientific Method",
+    "questions": {
+        "What is a testable explanation called?": {
+            "type": ["typed"],
+            "prompts": ["What is a testable explanation called?"],
+            "answers": ["Hypothesis"]
+        },
+        "Explain why scientists perform experiments.": {
+            "type": ["explain"],
+            "prompts": ["Explain why scientists perform experiments."],
+            "answers": ["Scientists perform experiments to test hypotheses, collect evidence, and determine whether observations support or contradict their predictions."]
+        },
+        "What should a scientist do after collecting experimental data?": {
+            "type": ["2choice"],
+            "prompts": ["What should a scientist do after collecting experimental data?"],
+            "checkanswers": ["Analyze the data"],
+            "wronganswers": ["Ignore the data, Change the hypothesis without examining results, Delete unexpected results"]
+        },
+        "Can a scientific hypothesis be tested?": {
+            "type": ["2choice"],
+            "prompts": ["Can a scientific hypothesis be tested?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What do scientists use to record observations and measurements?": {
+            "type": ["typed"],
+            "prompts": ["What do scientists use to record observations and measurements?"],
+            "answers": ["Data"]
+        }
+    }
+}

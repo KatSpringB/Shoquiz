@@ -1,0 +1,32 @@
+{
+    "title": "Animal Science",
+    "questions": {
+        "What is the largest animal known to have ever lived?": {
+            "type": ["typed"],
+            "prompts": ["What is the largest animal known to have ever lived?"],
+            "answers": ["Blue whale"]
+        },
+        "Explain why mammals are different from most other animal groups.": {
+            "type": ["explain"],
+            "prompts": ["Explain why mammals are different from most other animal groups."],
+            "answers": ["Mammals are vertebrates characterized by traits including hair or fur and mammary glands that produce milk for their young. Most mammals also give birth to live young."]
+        },
+        "Which animal is known for having a long trunk?": {
+            "type": ["2choice"],
+            "prompts": ["Which animal is known for having a long trunk?"],
+            "checkanswers": ["Elephant"],
+            "wronganswers": ["Giraffe, Zebra, Gorilla"]
+        },
+        "Are birds vertebrates?": {
+            "type": ["2choice"],
+            "prompts": ["Are birds vertebrates?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What is a group of wolves commonly called?": {
+            "type": ["typed"],
+            "prompts": ["What is a group of wolves commonly called?"],
+            "answers": ["Pack"]
+        }
+    }
+}

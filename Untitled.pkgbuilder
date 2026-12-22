@@ -1,0 +1,72 @@
+{
+  "installer" : {
+    "components" : [
+      {
+        "extraFiles" : [
+
+        ],
+        "files" : [
+          {
+            "destination" : "\/Library\/Application Support\/Shoquiz",
+            "source" : {
+              "absoluteFilePath" : "\/Users\/mickeygelb\/Documents\/squiz\/sq.py"
+            },
+            "uid" : "qoykaiyscl"
+          },
+          {
+            "destination" : "\/Applications",
+            "source" : {
+              "absoluteFilePath" : "\/Users\/mickeygelb\/Documents\/squiz\/Shoquiz.app"
+            },
+            "uid" : "ojazoidzft"
+          }
+        ],
+        "name" : "Package",
+        "requireAdminPassword" : true,
+        "requireAfterInstall" : "none",
+        "requireAppsNotRunning" : [
+
+        ],
+        "uid" : "peufwurqrv"
+      }
+    ],
+    "conclusionContent" : {
+
+    },
+    "gatekeeperScheme" : "none",
+    "identifier" : "com.mickeygelb.shoquizbase",
+    "licenseContent" : {
+      "en" : {
+        "absoluteFilePath" : "\/Users\/mickeygelb\/Downloads\/legalcode.txt"
+      }
+    },
+    "name" : "Shoquiz",
+    "options" : {
+      "allowedDestinations" : "anyDisk,startUpDisk,userFolder",
+      "architectures" : "all",
+      "installChoiceCustomization" : "always",
+      "minDiskSpace" : 10240,
+      "minOSVersion" : "10.13.0"
+    },
+    "readmeContent" : {
+
+    },
+    "suggestedFilePath" : "\/Users\/mickeygelb\/Documents\/squiz\/Shoquiz.pkg",
+    "uid" : "yndcxnbpoq",
+    "version" : "1",
+    "welcomeContent" : {
+      "en" : {
+        "absoluteFilePath" : "\/Users\/mickeygelb\/Documents\/squiz\/IntroEN.txt"
+      }
+    },
+    "windowOptions" : {
+      "backgroundImageDimmed" : true,
+      "backgroundImageFile" : {
+        "absoluteFilePath" : "\/Users\/mickeygelb\/Downloads\/Pixel Tablet.png"
+      },
+      "backgroundImagePosition" : "left",
+      "backgroundImageScaling" : "tofit"
+    }
+  },
+  "version" : 1
+}

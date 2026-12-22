@@ -1,0 +1,56 @@
+{
+  "title" : "bita is",
+  "questions" : {
+    "bita is ____ ." : {
+      "end" : [
+        "."
+      ],
+      "start" : [
+        "bita is"
+      ],
+      "prompts" : [
+
+      ],
+      "answers" : [
+
+      ],
+      "blank" : [
+        "funnnyyy"
+      ],
+      "type" : [
+        "blank"
+      ],
+      "wronganswers" : [
+
+      ],
+      "checkanswers" : [
+
+      ]
+    },
+    "am i bita" : {
+      "type" : [
+        "typed"
+      ],
+      "prompts" : [
+        "am i bita"
+      ],
+      "answers" : [
+        "no"
+      ]
+    },
+    "is bita a turkey  ?" : {
+      "wronganswers" : [
+        "yes, no"
+      ],
+      "type" : [
+        "2choice"
+      ],
+      "checkanswers" : [
+        "maybe"
+      ],
+      "prompts" : [
+        "is bita a turkey  ?"
+      ]
+    }
+  }
+}

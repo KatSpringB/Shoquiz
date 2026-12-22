@@ -1,0 +1,3 @@
+This Installer Will install Shoquiz.
+Python 3 is required.
+You can get it at https://www.python.org/downloads/.

@@ -1,0 +1,32 @@
+{
+    "title": "The Solar System",
+    "questions": {
+        "What is the largest planet in our Solar System?": {
+            "type": ["typed"],
+            "prompts": ["What is the largest planet in our Solar System?"],
+            "answers": ["Jupiter"]
+        },
+        "Explain what the Solar System is.": {
+            "type": ["explain"],
+            "prompts": ["Explain what the Solar System is."],
+            "answers": ["The Solar System is the collection of the Sun and all the objects that orbit it, including planets, dwarf planets, moons, asteroids, and comets."]
+        },
+        "Which planet is closest to the Sun?": {
+            "type": ["2choice"],
+            "prompts": ["Which planet is closest to the Sun?"],
+            "checkanswers": ["Mercury"],
+            "wronganswers": ["Venus, Earth, Mars"]
+        },
+        "Does Earth orbit the Sun?": {
+            "type": ["2choice"],
+            "prompts": ["Does Earth orbit the Sun?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What is the name of Earth's natural satellite?": {
+            "type": ["typed"],
+            "prompts": ["What is the name of Earth's natural satellite?"],
+            "answers": ["The Moon"]
+        }
+    }
+}

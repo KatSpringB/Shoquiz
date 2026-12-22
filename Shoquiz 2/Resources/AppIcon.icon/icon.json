@@ -1,0 +1,322 @@
+{
+  "color-space-for-untagged-svg-colors" : "display-p3",
+  "features" : [
+    "refractivity"
+  ],
+  "fill" : {
+    "solid" : "display-p3:0.01380,0.00864,0.00221,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "fill-specializations" : [
+            {
+              "appearance" : "light",
+              "idiom" : "square",
+              "value" : {
+                "automatic-gradient" : "srgb:1.00000,0.97255,0.90196,1.00000"
+              }
+            },
+            {
+              "appearance" : "light",
+              "idiom" : "iOS",
+              "value" : {
+                "automatic-gradient" : "srgb:1.00000,0.97255,0.90196,1.00000"
+              }
+            },
+            {
+              "appearance" : "light",
+              "idiom" : "watchOS",
+              "value" : {
+                "automatic-gradient" : "srgb:1.00000,0.97255,0.90196,1.00000"
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "Oval.svg",
+          "name" : "Oval",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              275.4410825,
+              258.7255291
+            ]
+          }
+        },
+        {
+          "blend-mode" : "normal",
+          "fill-specializations" : [
+            {
+              "appearance" : "light",
+              "idiom" : "square",
+              "value" : {
+                "automatic-gradient" : "srgb:0.26667,0.84314,0.71373,1.00000"
+              }
+            },
+            {
+              "appearance" : "light",
+              "idiom" : "iOS",
+              "value" : {
+                "automatic-gradient" : "srgb:0.26667,0.84314,0.71373,1.00000"
+              }
+            },
+            {
+              "appearance" : "light",
+              "idiom" : "watchOS",
+              "value" : {
+                "automatic-gradient" : "srgb:0.26667,0.84314,0.71373,1.00000"
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "Oval.svg",
+          "name" : "Oval",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -249.332355,
+              -1.823412899999994
+            ]
+          }
+        },
+        {
+          "blend-mode" : "normal",
+          "fill-specializations" : [
+            {
+              "value" : {
+                "automatic-gradient" : "srgb:0.58039,0.47059,0.61176,1.00000"
+              }
+            },
+            {
+              "appearance" : "light",
+              "idiom" : "iOS",
+              "value" : {
+                "automatic-gradient" : "srgb:0.58039,0.47059,0.61176,1.00000"
+              }
+            }
+          ],
+          "glass" : true,
+          "image-name" : "Oval.svg",
+          "name" : "Oval",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              275.4410825,
+              -258.8234129
+            ]
+          }
+        },
+        {
+          "blend-mode" : "normal",
+          "fill" : {
+            "automatic-gradient" : "srgb:0.58039,0.47059,0.61176,1.00000"
+          },
+          "glass" : true,
+          "image-name" : "Rectangle 4.svg",
+          "name" : "Rectangle 4",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -114.46875,
+              -258.7744709
+            ]
+          }
+        },
+        {
+          "blend-mode" : "normal",
+          "fill" : {
+            "automatic-gradient" : "srgb:0.26667,0.84314,0.71373,1.00000"
+          },
+          "glass" : true,
+          "hidden-specializations" : [
+            {
+              "idiom" : "square",
+              "value" : false
+            }
+          ],
+          "image-name" : "Rectangle 5.svg",
+          "name" : "Rectangle 5",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              140.3046875,
+              0.04894200000001092
+            ]
+          }
+        },
+        {
+          "blend-mode" : "normal",
+          "fill" : {
+            "automatic-gradient" : "srgb:1.00000,0.97255,0.90196,1.00000"
+          },
+          "glass" : true,
+          "image-name" : "Rectangle 6.svg",
+          "name" : "Rectangle 6",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -114.46874960000002,
+              258.7744711
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.6
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill" : {
+            "solid" : "srgb:0.00000,0.53333,1.00000,0.00000"
+          },
+          "glass" : true,
+          "hidden-specializations" : [
+            {
+              "value" : false
+            },
+            {
+              "idiom" : "iOS",
+              "value" : false
+            }
+          ],
+          "image-name-specializations" : [
+            {
+              "value" : "Rectangle.svg"
+            },
+            {
+              "idiom" : "watchOS",
+              "value" : ";'ll;'.svg"
+            }
+          ],
+          "name" : ";'ll;'",
+          "opacity" : 0,
+          "position-specializations" : [
+            {
+              "idiom" : "watchOS",
+              "value" : {
+                "scale" : 0,
+                "translation-in-points" : [
+                  0,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "refractivity-specializations" : [
+        {
+          "value" : {
+            "depth" : 0.3203125,
+            "enabled" : false,
+            "strength" : 1
+          }
+        },
+        {
+          "appearance" : "tinted",
+          "value" : {
+            "depth" : 0.343046875,
+            "enabled" : true,
+            "strength" : -0.119609375
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.6
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill" : "none",
+          "glass-specializations" : [
+            {
+              "value" : true
+            },
+            {
+              "appearance" : "dark",
+              "value" : true
+            }
+          ],
+          "hidden-specializations" : [
+            {
+              "idiom" : "iOS",
+              "value" : false
+            }
+          ],
+          "image-name" : "Rectangle 7.svg",
+          "name" : "Rectangle 7",
+          "opacity-specializations" : [
+            {
+              "value" : 1
+            },
+            {
+              "appearance" : "dark",
+              "value" : 0
+            },
+            {
+              "appearance" : "tinted",
+              "value" : 0
+            }
+          ],
+          "position-specializations" : [
+            {
+              "value" : {
+                "scale" : 1,
+                "translation-in-points" : [
+                  0.3636045869999407,
+                  -1.7744707250000715
+                ]
+              }
+            },
+            {
+              "idiom" : "iOS",
+              "value" : {
+                "scale" : 1.06,
+                "translation-in-points" : [
+                  0,
+                  0
+                ]
+              }
+            },
+            {
+              "idiom" : "watchOS",
+              "value" : {
+                "scale" : 1.2,
+                "translation-in-points" : [
+                  0.3636045869999407,
+                  -1.7744707250000715
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.6
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : "shared"
+  }
+}

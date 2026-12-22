@@ -1,0 +1,9 @@
+{
+  "id" : "baeaad28-ed00-438e-bfdf-e023b8961bb8",
+  "targets" : [
+    {
+      "id" : "ca32824c-2814-4db0-a2b4-7254d3f321bd",
+      "name" : "Shoquiz NiOS"
+    }
+  ]
+}

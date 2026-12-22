@@ -1,0 +1,16 @@
+{
+  "title": "Shoquiz_Commentary_Detergent_Obsession",
+  "questions": {
+    "just the prompt again": {
+      "type": [
+        "typed"
+      ],
+      "prompts": [
+        "Describe the narrator's emotional state when encountering the detergent pods"
+      ],
+      "answers": [
+        "The narrator expresses intense desire and a sense of inevitability, showing a deep psychological attachment to the pods despite the absurdity of the act."
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+Goto 10
+
+Lbl 10
+Menu("W1","Works",11,"Hello",12,"Back",10)
+
+Lbl 11
+ClrHome
+Disp "Is the software working?"
+Disp "Yes"
+Pause 
+Goto 10
+
+Lbl 12
+ClrHome
+Disp "Say Hi"
+Disp "Hi, Hello"
+Pause 
+Goto 10

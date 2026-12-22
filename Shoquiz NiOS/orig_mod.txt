@@ -1,0 +1,46 @@
+426:        .sorted {
+3159:        .navigationViewStyle(.stack)
+3182:        .navigationViewStyle(.stack)
+3226:        .buttonStyle(.plain)
+3281:        .buttonStyle(.plain)
+3317:        .buttonStyle(.plain)
+3359:        .buttonStyle(.plain)
+3403:        .buttonStyle(.plain)
+3432:        .buttonStyle(.plain)
+3596:        .buttonStyle(.plain)
+3597:        .contextMenu {
+3639:        .buttonStyle(.plain)
+3640:        .swipeActions(edge: .trailing) {
+3648:        .swipeActions(edge: .leading) {
+3684:        .buttonStyle(.plain)
+3708:        .buttonStyle(.plain)
+4212:        .onAppear {
+4215:        .onChange(of: librarySearchText) { newValue in
+4221:        .onChange(of: librarySearchText) { newValue in
+4227:        .onChange(of: librarySearchText) { newValue in
+4233:        .onReceive(NotificationCenter.default.publisher(for: .shoquizSwitchTab)) { note in
+4242:        .onReceive(NotificationCenter.default.publisher(for: .shoquizOpenFile)) { note in
+4250:        .onFourFingerLongPress {
+4253:        .fullScreenCover(isPresented: $showDebugEverything) {
+4279:        .fullScreenCover(isPresented: $showIOS15Onboarding) {
+4294:        .onAppear {
+5207:        .navigationTitle("Library")
+5209:        .modifier(
+5215:        .modifier(
+5223:        .modifier(
+5244:        .onReceive(
+5265:        .sheet(isPresented: $showStore) {
+5269:        .sheet(isPresented: $showSettings) {
+5278:        .sheet(isPresented: $showmember) {
+5282:        .sheet(isPresented: $filepci) {
+5286:        .sheet(isPresented: $showStats) {
+5313:        .sheet(item: Binding(
+5320:        .sheet(item: Binding(
+5331:        .sheet(isPresented: $showSubjectQuizPicker) {
+5343:        .overlay {
+5361:        .alert("Couldn't Build Quiz", isPresented: $subjectQuizFailed) {
+5367:        .alert("New Folder", isPresented: $showNewFolderAlert) {
+5376:        .alert(
+5393:        .fileImporter(
+5424:        .confirmationDialog(
+6208:        .sheet(isPresented: $showHTMLPreview) {

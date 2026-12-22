@@ -1,0 +1,30 @@
+{
+    "title": "Test Quiz Data N",
+    "questions": {
+        "Works": {
+            "type": [
+                "typed"
+            ],
+            "prompts": [
+                "Is the software working?"
+            ],
+            "answers": [
+                "Yes"
+            ]
+        },
+        "Hello": {
+            "type": [
+                "2choice"
+            ],
+            "prompts": [
+                "Say Hi"
+            ],
+            "checkanswers": [
+                "Hi, Hello"
+            ],
+            "wronganswers": [
+                "Bye, Goodbye"
+            ]
+        }
+    }
+}

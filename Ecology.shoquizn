@@ -1,0 +1,32 @@
+{
+    "title": "Ecology",
+    "questions": {
+        "What do we call an organism that makes its own food?": {
+            "type": ["typed"],
+            "prompts": ["What do we call an organism that makes its own food?"],
+            "answers": ["Producer", "Autotroph"]
+        },
+        "Explain what an ecosystem is.": {
+            "type": ["explain"],
+            "prompts": ["Explain what an ecosystem is."],
+            "answers": ["An ecosystem consists of living organisms interacting with one another and with the nonliving parts of their environment."]
+        },
+        "Which organisms are usually at the beginning of a food chain?": {
+            "type": ["2choice"],
+            "prompts": ["Which organisms are usually at the beginning of a food chain?"],
+            "checkanswers": ["Producers"],
+            "wronganswers": ["Predators, Decomposers, Parasites"]
+        },
+        "Do decomposers help recycle nutrients in ecosystems?": {
+            "type": ["2choice"],
+            "prompts": ["Do decomposers help recycle nutrients in ecosystems?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What gas do plants take in during photosynthesis?": {
+            "type": ["typed"],
+            "prompts": ["What gas do plants take in during photosynthesis?"],
+            "answers": ["Carbon dioxide", "CO2"]
+        }
+    }
+}

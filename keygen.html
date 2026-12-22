@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ShoQuiz Keygen</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+<style>
+  body{font-family:Roboto,sans-serif;background:#f0f0f0;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+  #card{background:#fff;padding:24px;border-radius:16px;box-shadow:0 10px 25px rgba(0,0,0,0.2);width:95%;max-width:480px}
+  h1{margin-top:0;font-size:1.5rem;margin-bottom:16px}
+  input,button{padding:10px;border-radius:8px;border:1px solid #ccc;width:100%;margin-bottom:12px;font-size:1rem}
+  button{background:#94789C;color:#fff;font-weight:700;border:none;cursor:pointer}
+  pre{background:#eee;padding:10px;border-radius:8px;overflow-x:auto}
+</style>
+</head>
+<body>
+<div id="card">
+  <h1>ShoQuiz Keygen</h1>
+  
+  <label>APP SECRET (the one in here is the right one dont change it)</label>
+  <input id="secret" type="text" value="yes_ying_yang_likes_miku">
+  
+  <label>App Key (optional username)</label>
+  <input id="appUser" type="text" placeholder="username (optional)">
+  <button id="genApp">Generate App Key</button>
+  
+  <label>Quiz Key (filename only)</label>
+  <input id="quizFile" type="text" placeholder="quiz filename e.g. test.shoquiz">
+  <button id="genQuiz">Generate Quiz Key</button>
+  
+  <label>Output</label>
+  <pre id="output"></pre>
+  <button id="copyBtn">Copy</button>
+</div>
+
+<script>
+function encryptAES(plain, secret){ return CryptoJS.AES.encrypt(plain, secret).toString(); }
+
+document.getElementById('genApp').onclick = ()=>{
+  const secret = document.getElementById('secret').value.trim();
+  const user = document.getElementById('appUser').value.trim();
+  const plaintext = user ? `shoquiz_unlocked:${user}` : 'shoquiz_unlocked';
+  const cipher = encryptAES(plaintext, secret);
+  document.getElementById('output').textContent = cipher;
+};
+
+document.getElementById('genQuiz').onclick = ()=>{
+  const secret = document.getElementById('secret').value.trim();
+  const file = document.getElementById('quizFile').value.trim();
+  if(!file){ alert('Enter quiz filename'); return; }
+  const plaintext = `quiz:${file}`;
+  const cipher = encryptAES(plaintext, secret);
+  document.getElementById('output').textContent = cipher;
+};
+
+document.getElementById('copyBtn').onclick = ()=>{
+  const text = document.getElementById('output').textContent;
+  if(text) navigator.clipboard.writeText(text).then(()=>alert('Copied!'));
+};
+</script>
+</body>
+</html>

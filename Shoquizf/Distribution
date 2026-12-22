@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>Shoquiz</title>
+    <background file="Background.png" uti="public.png" alignment="left" scaling="tofit"/>
+    <background-darkAqua file="Background.png" uti="public.png" alignment="left" scaling="tofit"/>
+    <welcome file="Welcome.txt" uti="public.plain-text"/>
+    <license file="License.txt" uti="public.plain-text"/>
+    <options customize="never" hostArchitectures="ppc,i386,x86_64,arm64"/>
+    <domains enable_localSystem="true" enable_anywhere="true" enable_currentUserHome="true"/>
+    <volume-check>
+        <allowed-os-versions>
+            <os-version min="10.13.0"/>
+        </allowed-os-versions>
+    </volume-check>
+    <pkg-ref id="peufwurqrv" version="1" onConclusion="none">#Package.pkg</pkg-ref>
+    <pkg-ref id="peufwurqrv" packageIdentifier="com.mickeygelb.shoquizbase.peufwurqrv" installKBytes="5">
+        <must-close/>
+        <bundle-version/>
+    </pkg-ref>
+    <choices-outline>
+        <line choice="peufwurqrv"/>
+    </choices-outline>
+    <choice id="peufwurqrv" title="Package">
+        <pkg-ref id="peufwurqrv"/>
+    </choice>
+    <product id="com.mickeygelb.shoquizbase" version="1"/>
+</installer-gui-script>

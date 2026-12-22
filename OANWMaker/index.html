@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>ShoQuiz Maker ANW</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+<style>
+  :root {
+    --accent1: #94789C;
+    --accent2: #44D7B6;
+    --card-bg: rgba(255,255,255,0.94);
+    --muted: #666;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family: Roboto, system-ui, -apple-system, "Segoe UI", Arial;
+    display:flex;align-items:center;justify-content:center;
+    background: conic-gradient(from 0deg, var(--accent1), var(--accent2), #FFF8E6);
+    padding:20px;
+    color:#222;
+  }
+  #card{
+    width:100%; max-width:1100px; background:var(--card-bg); border-radius:16px;
+    box-shadow:0 12px 40px rgba(0,0,0,0.14); padding:18px; display:grid; grid-template-columns: 1fr 420px; gap:14px;
+  }
+  header{grid-column:1/-1; display:flex; justify-content:space-between; align-items:center;}
+  h1{margin:0;font-size:1.4rem}
+  .muted{color:var(--muted); font-size:0.95rem}
+
+  /* left column form */
+  .form { display:flex; flex-direction:column; gap:10px; }
+  label{font-size:0.95rem}
+  input[type="text"], textarea, select {
+    padding:10px; border-radius:8px; border:1px solid #ccc; font-size:0.95rem; width:100%;
+    background:white;
+  }
+  textarea{min-height:84px; resize:vertical}
+  .row{display:flex; gap:8px; align-items:center}
+  .row > * { flex:1; }
+
+  button {
+    padding:10px 12px; border-radius:10px; border:none; cursor:pointer;
+    font-weight:700; color:#fff; background: linear-gradient(45deg,var(--accent1),var(--accent2));
+  }
+  .small { padding:8px 10px; font-weight:700; border-radius:8px; font-size:0.95rem; }
+  .danger { background: #d9534f; }
+  .ghost { background: white; color: #333; border:1px solid #ddd; font-weight:600; }
+
+  /* right column list & info */
+  #right { display:flex; flex-direction:column; gap:12px; }
+  #listbox { height:360px; overflow:auto; border:1px solid #eee; padding:8px; border-radius:8px; background:#fafafa; }
+  .item { padding:8px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; gap:8px; border-bottom:1px solid #eee; }
+  .item:last-child{ border-bottom: none; }
+  .item .title{ font-weight:700 }
+  .keyblock { background:#fff; padding:12px; border-radius:8px; border:1px solid #eee; }
+  pre { background:#f7f7f7; padding:10px; border-radius:8px; overflow:auto; font-family: monospace; font-size:0.9rem; }
+
+  footer { grid-column:1/-1; display:flex; justify-content:flex-end; gap:8px; color:var(--muted); font-size:0.9rem; padding-top:4px; }
+
+  @media (max-width:980px){
+    #card { grid-template-columns: 1fr; }
+    #right { order: 2; }
+  }
+
+  /* Activation overlay */
+  #overlay {
+    position: fixed; inset:0; background: rgba(0,0,0,0.45); display:flex; align-items:center; justify-content:center;
+  }
+  #overlayCard { width:90%; max-width:520px; background:var(--card-bg); border-radius:12px; padding:18px; box-shadow:0 12px 40px rgba(0,0,0,0.25); }
+</style>
+</head>
+<body>
+
+<div id="card" role="application" aria-label="ShoQuiz Maker">
+  <header>
+    <div>
+      <h1>ShoQuiz Maker — Web</h1>
+      <div class="muted">Create and export <code>.shoquizn</code> files — requires activation</div>
+    </div>
+    <div class="muted" id="statusText">Status: <strong id="activationStatus">Locked</strong></div>
+  </header>
+
+  <!-- LEFT: form -->
+  <section class="form" id="left">
+    <label>Title</label>
+    <input id="titleInput" type="text" value="New ShoQuizN" />
+
+    <div class="row">
+      <div>
+        <label>Question Type</label>
+        <select id="typeSelect">
+          <option value="typed">typed</option>
+          <option value="2choice">2choice</option>
+        </select>
+      </div>
+      <div>
+        <label>&nbsp;</label>
+        <button id="addBtn" class="small">Add / Edit Term</button>
+      </div>
+    </div>
+
+    <label>Term (question key)</label>
+    <input id="termInput" type="text" placeholder="Term / question text (used as key)">
+
+    <label>Prompts (comma-separated)</label>
+    <input id="promptsInput" type="text" placeholder="e.g. Prompt one, Prompt two">
+
+    <label>Answers (comma-separated)</label>
+    <input id="answersInput" type="text" placeholder="For typed: acceptable answers; for 2choice: correct answers">
+
+    <div id="wrongArea" style="display:none">
+      <label>Wrong Answers (comma-separated)</label>
+      <input id="wrongInput" type="text" placeholder="Wrong option 1, Wrong option 2">
+    </div>
+
+    <div style="display:flex; gap:8px;">
+      <button id="clearBtn" class="small ghost" type="button">Clear Inputs</button>
+      <button id="deleteBtn" class="small danger" type="button">Delete Selected</button>
+    </div>
+
+    <hr style="border:none;border-top:1px solid #eee"/>
+
+    <div style="display:flex; gap:8px; align-items:center;">
+      <label style="flex:1;">
+        Load .shoquizn
+        <input id="loadInput" type="file" accept=".shoquizn,.json" style="margin-top:8px"/>
+      </label>
+      <button id="saveBtn" class="small">Save .shoquizn</button>
+    </div>
+
+    <div style="margin-top:6px;">
+      <label class="muted">Last saved filename</label>
+      <div id="lastSaved" class="muted">—</div>
+    </div>
+  </section>
+
+  <!-- RIGHT: list + info -->
+  <aside id="right">
+    <div>
+      <div class="muted">Questions</div>
+      <div id="listbox" role="list" aria-label="Question list"></div>
+    </div>
+
+    <div class="keyblock">
+      <div class="muted">App Activation</div>
+      <div style="margin-top:8px">
+        <label class="muted">Activation stored in browser</label>
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <input id="appKeyField" type="text" placeholder="Paste App Key here">
+          <button id="activateBtn" class="small">Activate</button>
+        </div>
+        <div id="activateMsg" class="muted" style="margin-top:8px"></div>
+      </div>
+    </div>
+  </aside>
+
+  <footer>ShoQuiz Maker ANW</footer>
+</div>
+
+<!-- Activation overlay (shown only if not activated and user tries actions) -->
+<div id="overlay" style="display:none" aria-hidden="true">
+  <div id="overlayCard">
+    <h3>Activation required</h3>
+    <p>Paste your App Key to unlock ShoQuiz Maker ANW. You probably shouldn't be here if I didn't send this to you</p>
+    <input id="overlayKey" type="text" placeholder="Paste App Key here" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ccc"/>
+    <div style="display:flex; gap:8px; margin-top:10px;">
+      <button id="overlayActivate" class="small">Activate</button>
+      <button id="overlayClose" class="small ghost">Close</button>
+    </div>
+    <div id="overlayMsg" class="muted" style="margin-top:8px"></div>
+  </div>
+</div>
+
+<script>
+/* ===== configuration ===== */
+const APP_SECRET = "shoquizmakerinternalsecretstopit-personalizedpartHere";
+const STORAGE_KEY = "shoquiz_maker_activation";
+const DATA_KEY = "shoquiz_maker_data";
+
+/* ===== state ===== */
+let data = { title: "New ShoQuizN", questions: {} };
+let selectedTerm = null;
+
+/* ===== elements ===== */
+const titleInput = document.getElementById("titleInput");
+const typeSelect = document.getElementById("typeSelect");
+const termInput = document.getElementById("termInput");
+const promptsInput = document.getElementById("promptsInput");
+const answersInput = document.getElementById("answersInput");
+const wrongArea = document.getElementById("wrongArea");
+const wrongInput = document.getElementById("wrongInput");
+const addBtn = document.getElementById("addBtn");
+const clearBtn = document.getElementById("clearBtn");
+const deleteBtn = document.getElementById("deleteBtn");
+const listbox = document.getElementById("listbox");
+const saveBtn = document.getElementById("saveBtn");
+const loadInput = document.getElementById("loadInput");
+const lastSaved = document.getElementById("lastSaved");
+const appKeyField = document.getElementById("appKeyField");
+const activateBtn = document.getElementById("activateBtn");
+const activateMsg = document.getElementById("activateMsg");
+const overlay = document.getElementById("overlay");
+const overlayKey = document.getElementById("overlayKey");
+const overlayActivate = document.getElementById("overlayActivate");
+const overlayClose = document.getElementById("overlayClose");
+const overlayMsg = document.getElementById("overlayMsg");
+const activationStatus = document.getElementById("activationStatus");
+
+/* ===== helpers ===== */
+function encryptAES(plain, secret){ return CryptoJS.AES.encrypt(plain, secret).toString(); }
+function decryptAES(cipher, secret){
+  try {
+    const bytes = CryptoJS.AES.decrypt(cipher, secret);
+    const plain = bytes.toString(CryptoJS.enc.Utf8);
+    return plain || null;
+  } catch (e) { return null; }
+}
+
+/* ===== activation ===== */
+function setActivated(encryptedKey){
+  localStorage.setItem(STORAGE_KEY, encryptedKey);
+  activationStatus.textContent = "Activated";
+  activateMsg.textContent = "Activated — maker unlocked";
+  document.getElementById("statusText").classList.remove("muted");
+  closeOverlay();
+  loadStoredData();
+}
+function clearActivation(){
+  localStorage.removeItem(STORAGE_KEY);
+  activationStatus.textContent = "Locked";
+  activateMsg.textContent = "Activation cleared";
+}
+
+/* check stored activation on load */
+function isActivated(){
+  const key = localStorage.getItem(STORAGE_KEY);
+  if(!key) return false;
+  const dec = decryptAES(key, APP_SECRET);
+  return !!(dec && dec.startsWith("shoquiz_unlocked"));
+}
+
+/* UI for overlay */
+function openOverlay(msg){
+  overlayMsg.textContent = msg || "";
+  overlay.style.display = "flex";
+  overlay.setAttribute("aria-hidden","false");
+}
+function closeOverlay(){ overlay.style.display = "none"; overlay.setAttribute("aria-hidden","true"); overlayMsg.textContent=""; }
+
+/* ===== data handling ===== */
+function refreshList(){
+  listbox.innerHTML = "";
+  const keys = Object.keys(data.questions);
+  if(keys.length === 0){
+    listbox.innerHTML = '<div class="muted">No questions yet</div>';
+    return;
+  }
+  keys.forEach(term=>{
+    const node = document.createElement("div");
+    node.className = "item";
+    const left = document.createElement("div");
+    left.style.flex = "1";
+    left.innerHTML = `<div class="title">${escapeHtml(term)}</div><div class="muted">${(data.questions[term].prompts||[]).slice(0,1).join(", ")}</div>`;
+    const right = document.createElement("div");
+    const editBtn = document.createElement("button");
+    editBtn.textContent = "Edit";
+    editBtn.className = "small ghost";
+    editBtn.onclick = ()=> loadQuestion(term);
+    const selBtn = document.createElement("button");
+    selBtn.textContent = "Select";
+    selBtn.className = "small";
+    selBtn.onclick = ()=> { loadQuestion(term); selectedTerm = term; };
+    right.appendChild(editBtn); right.appendChild(selBtn);
+    node.appendChild(left); node.appendChild(right);
+    listbox.appendChild(node);
+  });
+}
+
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]); }
+
+/* load a question into inputs */
+function loadQuestion(term){
+  const q = data.questions[term];
+  if(!q) return;
+  termInput.value = term;
+  promptsInput.value = (q.prompts || []).join(", ");
+  if(q.type === "typed"){
+    typeSelect.value = "typed";
+    answersInput.value = (q.answers||[]).join(", ");
+    wrongInput.value = "";
+  } else {
+    typeSelect.value = "2choice";
+    answersInput.value = (q.checkanswers||[]).join(", ");
+    wrongInput.value = (q.wronganswers||[]).join(", ");
+  }
+  updateTypeVisibility();
+}
+
+/* add or edit question */
+function addOrEditQuestion(){
+  if(!isActivated()){
+    openOverlay("Please activate the maker with App Key first.");
+    return;
+  }
+  const term = termInput.value.trim();
+  const prompts = promptsInput.value.split(",").map(s=>s.trim()).filter(Boolean);
+  const answers = answersInput.value.split(",").map(s=>s.trim()).filter(Boolean);
+  const wrongs = wrongInput.value.split(",").map(s=>s.trim()).filter(Boolean);
+  if(!term || prompts.length===0 || answers.length===0){
+    alert("Please fill Term, Prompts and Answers.");
+    return;
+  }
+  const t = typeSelect.value;
+  if(t === "typed"){
+    data.questions[term] = { type: "typed", prompts: prompts, answers: answers };
+  } else {
+    data.questions[term] = { type: "2choice", prompts: prompts, checkanswers: answers, wronganswers: wrongs };
+  }
+  selectedTerm = term;
+  refreshList();
+  clearInputs();
+}
+
+/* delete selected question (by current selectedTerm or termInput) */
+function deleteSelected(){
+  const term = selectedTerm || termInput.value.trim();
+  if(!term || !data.questions[term]) { alert("No question selected to delete."); return; }
+  if(!confirm(`Delete question "${term}"?`)) return;
+  delete data.questions[term];
+  selectedTerm = null;
+  refreshList();
+  clearInputs();
+}
+
+/* clear inputs */
+function clearInputs(){
+  termInput.value = "";
+  promptsInput.value = "";
+  answersInput.value = "";
+  wrongInput.value = "";
+  typeSelect.value = "typed";
+  updateTypeVisibility();
+}
+
+/* save to file (download) */
+function saveToFile(){
+  if(!isActivated()){
+    openOverlay("Please activate the maker with App Key first.");
+    return;
+  }
+  data.title = titleInput.value.trim() || "Untitled ShoQuizN";
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: "application/json;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const fname = (data.title || "shoquiz") .replace(/[\\\/:*?"<>|]/g, "_") + ".shoquizn";
+  a.href = url; a.download = fname; document.body.appendChild(a); a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+  lastSaved.textContent = fname;
+  // persist data to localStorage for quick restore if desired
+  try { localStorage.setItem(DATA_KEY, JSON.stringify(data)); } catch(e){}
+}
+
+/* load from local file input */
+function handleLoadFile(ev){
+  const f = ev.target.files && ev.target.files[0];
+  if(!f) return;
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    try {
+      const obj = JSON.parse(e.target.result);
+      if(obj && obj.questions){
+        data = obj;
+        titleInput.value = data.title || "";
+        refreshList();
+        alert("Loaded " + f.name);
+      } else {
+        alert("File format doesn't look like a .shoquizn");
+      }
+    } catch(err){
+      alert("Failed to parse file: " + err);
+    }
+  };
+  reader.readAsText(f, "utf-8");
+}
+
+/* ===== key activation logic ===== */
+function tryActivateFromInput(rawKey){
+  const dec = decryptAES(rawKey, APP_SECRET);
+  if(dec && dec.startsWith("shoquiz_unlocked")){
+    // store raw key
+    localStorage.setItem(STORAGE_KEY, rawKey);
+    activationStatus.textContent = "Activated";
+    activateMsg.textContent = "Activated for maker";
+    return true;
+  }
+  return false;
+}
+
+/* UI update for type selection */
+function updateTypeVisibility(){
+  if(typeSelect.value === "2choice"){
+    wrongArea.style.display = "";
+  } else {
+    wrongArea.style.display = "none";
+  }
+}
+
+/* load stored data (persisted in localStorage if present) */
+function loadStoredData(){
+  const stored = localStorage.getItem(DATA_KEY);
+  if(stored){
+    try { data = JSON.parse(stored); titleInput.value = data.title || titleInput.value; } catch(e){}
+  }
+  refreshList();
+}
+
+/* ===== wire up events ===== */
+typeSelect.addEventListener("change", updateTypeVisibility);
+addBtn.addEventListener("click", addOrEditQuestion);
+clearBtn.addEventListener("click", clearInputs);
+deleteBtn.addEventListener("click", deleteSelected);
+saveBtn.addEventListener("click", saveToFile);
+loadInput.addEventListener("change", handleLoadFile);
+
+activateBtn.addEventListener("click", ()=>{
+  const raw = appKeyField.value.trim();
+  if(!raw){ activateMsg.textContent = "Paste an app key"; return; }
+  if(tryActivateFromInput(raw)){
+    appKeyField.value = "";
+    loadStoredData();
+  } else {
+    activateMsg.textContent = "Invalid App Key";
+  }
+});
+
+overlayActivate.addEventListener("click", ()=>{
+  const raw = overlayKey.value.trim();
+  if(!raw){ overlayMsg.textContent = "Enter an app key"; return; }
+  if(tryActivateFromInput(raw)){
+    overlayMsg.textContent = "Activated!";
+    closeOverlay();
+    loadStoredData();
+  } else {
+    overlayMsg.textContent = "Invalid App Key";
+  }
+});
+overlayClose.addEventListener("click", closeOverlay);
+
+/* on initial load: check existing activation */
+(function init(){
+  if(isActivated()){
+    activationStatus.textContent = "Activated";
+    activateMsg.textContent = "Activated (from saved key)";
+    loadStoredData();
+  } else {
+    activationStatus.textContent = "Locked";
+    // we do not force overlay open; user can paste key in right column or open overlay by attempting to save/add
+  }
+  updateTypeVisibility();
+})();
+
+/* intercept actions that require activation: show overlay */
+document.addEventListener("click", (e)=>{
+  const el = e.target;
+  if(el === addBtn || el === saveBtn || el === deleteBtn){
+    if(!isActivated()){
+      e.preventDefault();
+      openOverlay("This action requires activation. Paste your App Key (from the separate keygen) to proceed.");
+    }
+  }
+});
+
+/* utility: escape user input when inserting into DOM */
+function safeText(s){ return (s||"")+"".replace(/[&<>"']/g, c=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]); }
+</script>
+</body>
+</html>

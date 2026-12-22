@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<pkg-info overwrite-permissions="true" relocatable="false" identifier="com.mickeygelb.shoquizbase.peufwurqrv" postinstall-action="none" version="1" format-version="2" generator-version="InstallCmds-834 (23E224)" auth="root" minimumSystemVersion="10.13.0">
+    <payload numberOfFiles="6" installKBytes="5"/>
+    <bundle-version/>
+    <upgrade-bundle/>
+    <update-bundle/>
+    <atomic-update-bundle/>
+    <strict-identifier/>
+    <relocate/>
+</pkg-info>

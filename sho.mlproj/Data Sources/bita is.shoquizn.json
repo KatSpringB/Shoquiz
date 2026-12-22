@@ -1,0 +1,37 @@
+{
+  "activityEntities" : [
+    "dataSourceCreated",
+    [
+      {
+        "createdDate" : "2026-12-06T12:49:30Z",
+        "event" : "dataSourceCreated",
+        "id" : "06A48A39-5085-41D9-8156-DC4BB388A052",
+        "subtitle" : "bita is.shoquizn",
+        "title" : "Data Source Created"
+      }
+    ]
+  ],
+  "createdDate" : "2026-12-06T12:49:30Z",
+  "dataPathRelativeToProjectURL" : "../Shoquiz%20NiOS/Shoquiz%20NiOS/bita%20is.shoquizn/",
+  "dataResult" : {
+    "createdDate" : "2026-12-06T12:49:30Z",
+    "dataSourceID" : "A6B5CD0C-625B-4E1C-AC68-B5D758C77331",
+    "dataURL" : "file:///Users/usergeneric/Documents/squiz/Shoquiz%20NiOS/Shoquiz%20NiOS/bita%20is.shoquizn",
+    "error" : {
+      "code" : 0,
+      "domain" : "com.apple.CreateML.xpc",
+      "errorType" : "error",
+      "reason" : "Unable to parse /Users/usergeneric/Documents/squiz/Shoquiz NiOS/Shoquiz NiOS/bita is.shoquizn. It does not appear to be in JSON record format. A SequenceType of dictionaries is expected\n"
+    }
+  },
+  "dataURL" : "file:///Users/usergeneric/Documents/squiz/Shoquiz%20NiOS/Shoquiz%20NiOS/bita%20is.shoquizn",
+  "experimentIDs" : [
+
+  ],
+  "id" : "A6B5CD0C-625B-4E1C-AC68-B5D758C77331",
+  "modifiedDate" : "2026-12-06T12:49:53Z",
+  "pathType" : 0,
+  "preferredFilename" : "bita is.shoquizn",
+  "title" : "bita is.shoquizn",
+  "version" : "1.0"
+}

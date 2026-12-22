@@ -1,0 +1,32 @@
+{
+    "title": "Astronomy",
+    "questions": {
+        "What is the closest star to Earth?": {
+            "type": ["typed"],
+            "prompts": ["What is the closest star to Earth?"],
+            "answers": ["The Sun"]
+        },
+        "Explain what a galaxy is.": {
+            "type": ["explain"],
+            "prompts": ["Explain what a galaxy is."],
+            "answers": ["A galaxy is a huge gravitationally bound system containing stars, gas, dust, and other matter. Our Solar System is located in the Milky Way galaxy."]
+        },
+        "What type of object is the Sun?": {
+            "type": ["2choice"],
+            "prompts": ["What type of object is the Sun?"],
+            "checkanswers": ["Star"],
+            "wronganswers": ["Planet, Moon, Comet"]
+        },
+        "Is the Milky Way a galaxy?": {
+            "type": ["2choice"],
+            "prompts": ["Is the Milky Way a galaxy?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What is a light-year a measurement of?": {
+            "type": ["typed"],
+            "prompts": ["What is a light-year a measurement of?"],
+            "answers": ["Distance"]
+        }
+    }
+}

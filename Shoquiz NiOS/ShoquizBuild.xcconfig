@@ -1,0 +1,17 @@
+// Choose which distribution rules the main Shoquiz app uses.
+// Set this to `appstore` for App Store / TestFlight builds.
+// Set this to `sidestore` or sideloaded builds.
+SHOQUIZ_BUILD_MODE = sidestore
+
+// Expose the selected mode to the app at runtime through its Info.plist.
+INFOPLIST_KEY_ShoquizBuildMode = $(SHOQUIZ_BUILD_MODE)
+
+// Keep CarPlay scene metadata out of SideStore app bundles.
+INFOPLIST_PREPROCESSOR_DEFINITIONS = SHOQUIZ_SIDESTORE=1
+
+// For App Store builds, set this to the standard entitlements file and remove
+// SHOQUIZ_SIDESTORE from INFOPLIST_PREPROCESSOR_DEFINITIONS.
+SHOQUIZ_ENTITLEMENTS_FILE = "Shoquiz NiOS/Shoquiz NiOS SideStore.entitlements"
+
+// Expose the SideStore container-transfer Objective-C helpers to Swift.
+SWIFT_OBJC_BRIDGING_HEADER = $(SRCROOT)/Shoquiz NiOS/ShoquizContainerExporter/worse_query-Bridging-Header.h

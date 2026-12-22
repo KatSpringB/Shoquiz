@@ -1,0 +1,37 @@
+<key>CFBundleDocumentTypes</key>
+<array>
+    <dict>
+        <key>CFBundleTypeName</key>
+        <string>Shoquiz File</string>
+        <key>LSItemContentTypes</key>
+        <array>
+            <string>com.example.shoquiz</string>
+        </array>
+        <key>CFBundleTypeRole</key>
+        <string>Viewer</string>
+        <key>LSHandlerRank</key>
+        <string>Owner</string>
+    </dict>
+</array>
+<key>UTExportedTypeDeclarations</key>
+<array>
+    <dict>
+        <key>UTTypeIdentifier</key>
+        <string>com.example.shoquiz</string>
+        <key>UTTypeDescription</key>
+        <string>Shoquiz Data File</string>
+        <key>UTTypeConformsTo</key>
+        <array>
+            <string>public.json</string>
+        </array>
+        <key>UTTypeTagSpecification</key>
+        <dict>
+            <key>public.filename-extension</key>
+            <array>
+                <string>shoquiz</string>
+            </array>
+            <key>public.mime-type</key>
+            <string>application/json</string>
+        </dict>
+    </dict>
+</array>

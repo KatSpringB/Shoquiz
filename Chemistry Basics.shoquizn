@@ -1,0 +1,32 @@
+{
+    "title": "Chemistry Basics",
+    "questions": {
+        "What is the chemical symbol for oxygen?": {
+            "type": ["typed"],
+            "prompts": ["What is the chemical symbol for oxygen?"],
+            "answers": ["O"]
+        },
+        "Explain what an atom is.": {
+            "type": ["explain"],
+            "prompts": ["Explain what an atom is."],
+            "answers": ["An atom is the basic unit of an element. It contains a nucleus made of protons and neutrons, surrounded by electrons."]
+        },
+        "What is the chemical formula for water?": {
+            "type": ["2choice"],
+            "prompts": ["What is the chemical formula for water?"],
+            "checkanswers": ["H2O"],
+            "wronganswers": ["CO2, O2, NaCl"]
+        },
+        "Is gold a chemical element?": {
+            "type": ["2choice"],
+            "prompts": ["Is gold a chemical element?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What is the chemical symbol for carbon?": {
+            "type": ["typed"],
+            "prompts": ["What is the chemical symbol for carbon?"],
+            "answers": ["C"]
+        }
+    }
+}

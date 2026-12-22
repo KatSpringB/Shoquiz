@@ -1,0 +1,13 @@
+{
+    "title": "Untitled ShoQuizN",
+    "questions": {
+        "1+1": {
+            "type": "math",
+            "prompts": [
+                "1+1"
+            ],
+            "expression": "1+1",
+            "result": "2"
+        }
+    }
+}

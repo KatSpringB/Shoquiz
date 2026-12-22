@@ -1,0 +1,13 @@
+{
+    "title": "test",
+    "questions": {
+        "test": {
+            "prompts": [
+                "say test"
+            ],
+            "answers": [
+                "test"
+            ]
+        }
+    }
+}

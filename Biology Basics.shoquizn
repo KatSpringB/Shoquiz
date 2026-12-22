@@ -1,0 +1,32 @@
+{
+    "title": "Biology Basics",
+    "questions": {
+        "What is the basic unit of life?": {
+            "type": ["typed"],
+            "prompts": ["What is the basic unit of life?"],
+            "answers": ["Cell"]
+        },
+        "Explain photosynthesis.": {
+            "type": ["explain"],
+            "prompts": ["Explain photosynthesis."],
+            "answers": ["Photosynthesis is the process by which plants, algae, and some microorganisms use light energy to convert carbon dioxide and water into sugars, releasing oxygen as a byproduct."]
+        },
+        "Which molecule carries genetic information in most living organisms?": {
+            "type": ["2choice"],
+            "prompts": ["Which molecule carries genetic information in most living organisms?"],
+            "checkanswers": ["DNA"],
+            "wronganswers": ["ATP, Water, Glucose"]
+        },
+        "Are bacteria considered living organisms?": {
+            "type": ["2choice"],
+            "prompts": ["Are bacteria considered living organisms?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What pigment gives plants much of their green color?": {
+            "type": ["typed"],
+            "prompts": ["What pigment gives plants much of their green color?"],
+            "answers": ["Chlorophyll"]
+        }
+    }
+}

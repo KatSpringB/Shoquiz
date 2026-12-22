@@ -1,0 +1,32 @@
+{
+    "title": "Earth Science",
+    "questions": {
+        "What layer of Earth do we live on?": {
+            "type": ["typed"],
+            "prompts": ["What layer of Earth do we live on?"],
+            "answers": ["Crust"]
+        },
+        "Explain what causes earthquakes.": {
+            "type": ["explain"],
+            "prompts": ["Explain what causes earthquakes."],
+            "answers": ["Earthquakes occur when stored energy is suddenly released in Earth's crust, often because rocks move along faults as tectonic plates interact."]
+        },
+        "What is molten rock beneath Earth's surface called?": {
+            "type": ["2choice"],
+            "prompts": ["What is molten rock beneath Earth's surface called?"],
+            "checkanswers": ["Magma"],
+            "wronganswers": ["Lava, Granite, Sandstone"]
+        },
+        "Is Earth's outer core liquid?": {
+            "type": ["2choice"],
+            "prompts": ["Is Earth's outer core liquid?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What is the name of the process by which water falls from clouds to Earth's surface?": {
+            "type": ["typed"],
+            "prompts": ["What is the name of the process by which water falls from clouds to Earth's surface?"],
+            "answers": ["Precipitation"]
+        }
+    }
+}

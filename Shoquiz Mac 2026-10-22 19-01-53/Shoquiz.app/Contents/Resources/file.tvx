@@ -1,0 +1,34 @@
+
+                    Study mode is disabled during a quiz.
+                      
+                      
+                        .onAppear {
+
+                            if AB {
+
+                                let randomValue = Bool.random()
+                                print(
+                                    "Random gear variant:",
+                                    randomValue
+                                )
+                                showGearVariant = randomValue
+
+                                let randomValueSWV = Bool.random()
+                                print(
+                                    "Scan Worksheet Button:",
+                                    randomValueSWV
+                                )
+                                worksheetscanlibrary = randomValueSWV
+
+                                let randomValueRefreshtool =
+                                    Bool.random()
+
+                                print(
+                                    "Refresh in Toolbar:",
+                                    randomValueRefreshtool
+                                )
+
+                                refreshintoolbar =
+                                    randomValueRefreshtool
+                            }
+                        }

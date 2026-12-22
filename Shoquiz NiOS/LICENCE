@@ -1,0 +1,39 @@
+Shoquiz KO (Kinda-Open) License, Version 1.0
+Copyright (c) 2027 KatSpringB
+
+This license applies only to Shoquiz NiOS and the files that are part of it
+(the "Software"). Other KatSpringB projects are not covered by this license.
+
+Permission is granted, free of charge, to any person obtaining a copy of
+the Software to use, copy, modify, merge, publish, distribute, sublicense,
+and sell copies of the Software, subject to the following conditions:
+
+1. Notice. This license and the copyright notice above must be included
+   with all copies or substantial portions of the Software.
+
+2. Attribution. Any distributed copy or modified version must include a
+   visible link to the original Shoquiz repository, in the app or in its
+   accompanying documentation:
+   https://github.com/KatSpringB/squiz/
+
+3. Store distribution. You may not distribute a modified or unmodified
+   version of the Software on Apple's App Store, or through notarized
+   alternative distribution (including alternative app marketplaces such as
+   AltStore PAL and the Epic Games Store, and Web Distribution), without
+   first requesting permission, either by email to katspringb@icloud.com or
+   through a GitHub issue at https://github.com/KatSpringB/squiz/issues,
+   and receiving written approval from the copyright holder.
+
+4. DRM removal. You may remove or alter DRM, licensing checks, or paid
+   feature restrictions as part of a version with substantial changes. You
+   may not distribute a version whose changes consist only, or mainly, of
+   removing them, with little or no other meaningful change.
+
+5. Downstream. Copies and modified versions of the Software, including any
+   sublicense, remain subject to conditions 1 through 4.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

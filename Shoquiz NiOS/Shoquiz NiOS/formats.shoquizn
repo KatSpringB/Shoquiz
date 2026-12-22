@@ -1,0 +1,28 @@
+{
+    "title": "Format Test",
+    "questions": {
+        "HTML test": {
+            "type": [
+                "html"
+            ],
+            "prompts": [
+                "Create an HTML button that shows an alert."
+            ],
+            "refrence": [
+                "an html button that shows an alert, it could be like this, it doesnt have to be. <button type="button" onclick="alert('Hello world!')">Click Me!</button>"
+            ]
+        },
+        "Benjamin Franklin isn't": {
+            "type": [
+                "blank"
+            ],
+            "start": [
+                "Benjamin Franklin is not"
+            ],
+            "blank": [
+                "a turkey"
+            ],
+            "end": [
+                "."
+            ]
+        }

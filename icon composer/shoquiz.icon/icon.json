@@ -1,0 +1,139 @@
+{
+  "color-space-for-untagged-svg-colors" : "display-p3",
+  "fill" : "automatic",
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "fill" : {
+            "automatic-gradient" : "srgb:0.58039,0.47059,0.61176,1.00000"
+          },
+          "image-name" : "Rectangle 2.svg",
+          "name" : "Rectangle 2",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -249.46875,
+              -258.77447090000004
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "srgb:0.26667,0.84314,0.71373,1.00000"
+          },
+          "image-name" : "Rectangle 3 Copy.svg",
+          "name" : "Rectangle 3 Copy",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -249.46875,
+              -1.7744709000000398
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "srgb:1.00000,0.97255,0.90196,1.00000"
+          },
+          "image-name" : "Rectangle 3.svg",
+          "name" : "Rectangle 3",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              -249.46875,
+              258.7744711
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "srgb:0.58039,0.47059,0.61176,1.00000"
+          },
+          "image-name" : "Rectangle 4.svg",
+          "name" : "Rectangle 4",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              140.3046875,
+              -258.77447100000006
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "srgb:0.26667,0.84314,0.71373,1.00000"
+          },
+          "image-name" : "Rectangle 5.svg",
+          "name" : "Rectangle 5",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              140.3046875,
+              0.04894200000001092
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "automatic-gradient" : "srgb:1.00000,0.97255,0.90196,1.00000"
+          },
+          "image-name" : "Rectangle 6.svg",
+          "name" : "Rectangle 6",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              140.3046875,
+              258.7744711
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "srgb:0.00000,0.53333,1.00000,0.00000"
+          },
+          "glass" : true,
+          "image-name" : "Rectangle.svg",
+          "name" : "Rectangle"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.6
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    },
+    {
+      "layers" : [
+        {
+          "fill" : "none",
+          "glass" : true,
+          "hidden-specializations" : [
+            {
+              "idiom" : "iOS",
+              "value" : false
+            }
+          ],
+          "image-name" : "Rectangle 7.svg",
+          "name" : "Rectangle 7"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.6
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [
+      "iOS"
+    ]
+  }
+}

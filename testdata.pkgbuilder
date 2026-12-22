@@ -1,0 +1,57 @@
+{
+  "installer" : {
+    "components" : [
+      {
+        "extraFiles" : [
+
+        ],
+        "files" : [
+          {
+            "destination" : "\/Library\/Application Support\/Shoquiz",
+            "source" : {
+              "absoluteFilePath" : "\/Users\/mickeygelb\/Documents\/squiz\/Test Quiz Data.shoquiz"
+            },
+            "uid" : "zfkjejjlen"
+          }
+        ],
+        "name" : "Package",
+        "requireAdminPassword" : true,
+        "requireAfterInstall" : "none",
+        "requireAppsNotRunning" : [
+
+        ],
+        "uid" : "gzaozazfoy"
+      }
+    ],
+    "conclusionContent" : {
+
+    },
+    "gatekeeperScheme" : "none",
+    "licenseContent" : {
+
+    },
+    "name" : "Test Quiz Data",
+    "options" : {
+      "allowedDestinations" : "anyDisk,startUpDisk,userFolder",
+      "architectures" : "",
+      "installChoiceCustomization" : "always",
+      "minOSVersion" : "10.13.0"
+    },
+    "readmeContent" : {
+
+    },
+    "uid" : "nvqodnvueg",
+    "welcomeContent" : {
+
+    },
+    "windowOptions" : {
+      "backgroundImageDimmed" : true,
+      "backgroundImageFile" : {
+        "absoluteFilePath" : "\/Users\/mickeygelb\/Downloads\/Rectangle Copy 75.png"
+      },
+      "backgroundImagePosition" : "left",
+      "backgroundImageScaling" : "proportional"
+    }
+  },
+  "version" : 1
+}

@@ -1,0 +1,338 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "867593D7",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : true,
+      "internalID" : "FF80ED37",
+      "localizations" : [
+        {
+          "description" : "Make your own Shoquiz Data with this simple to use Maker!",
+          "displayName" : "Manual Maker",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "¡Crea tus propios datos de Shoquiz con este sencillo Creador!",
+          "displayName" : "Creador de Manuales",
+          "locale" : "es_MX"
+        }
+      ],
+      "productID" : "manualmaker",
+      "promotionalImageID" : "39B3DC5C",
+      "referenceName" : "Manual Maker",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "5.00",
+      "familyShareable" : false,
+      "internalID" : "8CE71393",
+      "localizations" : [
+        {
+          "description" : "Support my work as an indie dev. Does not get you anything in app.",
+          "displayName" : "$5 Tip",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Apoya mi trabajo como desarrollador independiente. No te da nada en la app.",
+          "displayName" : "Propina de $5",
+          "locale" : "es_MX"
+        }
+      ],
+      "productID" : "TipJar5",
+      "promotionalImageID" : "8EDB1DEA",
+      "referenceName" : "Tip Jar 5",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : true,
+    "_billingIssuesEnabled" : false,
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : {
+          "index" : 2,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : {
+          "index" : 1,
+          "type" : "purchase"
+        },
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : {
+          "index" : 0,
+          "type" : "verification"
+        },
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : {
+          "index" : 2,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : {
+          "index" : 2,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : {
+          "index" : 3,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : {
+          "index" : 3,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : {
+          "index" : 0,
+          "type" : "refund request"
+        },
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : {
+          "index" : 4,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ],
+    "_timeRate" : 0
+  },
+  "subscriptionBundleGroups" : [
+
+  ],
+  "subscriptionGroups" : [
+    {
+      "id" : "CF4F242B",
+      "localizations" : [
+
+      ],
+      "name" : "Shoquiz+",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "39.99",
+              "displayPrice" : "39.99",
+              "internalID" : "18981378",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "7BEF04F7",
+          "introductoryOffer" : {
+            "billingPlanType" : "BILLED_UPFRONT",
+            "internalID" : "BE23B85D",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P2W"
+          },
+          "introductoryOffers" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "internalID" : "BE23B85D",
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "subscriptionPeriod" : "P2W"
+            }
+          ],
+          "localizations" : [
+            {
+              "description" : "Ever needed to use AI Quiz more than once a month, or demo data from the store? If so, then this is for you!",
+              "displayName" : "Shoquiz+",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "¿Alguna vez necesitaste usar AI Quiz más de una vez al mes, o datos de demostración de la tienda? ¡Si es así, esto es para ti!",
+              "displayName" : "Shoquiz+",
+              "locale" : "es_MX"
+            }
+          ],
+          "productID" : "ShoquizPlus",
+          "promotionalImageID" : "F1C7D505",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Shoquiz+",
+          "subscriptionGroupID" : "CF4F242B",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "49.99",
+              "displayPrice" : "49.99",
+              "internalID" : "18981378",
+              "isEnabled" : true
+            },
+            {
+              "billingPlanType" : "MONTHLY",
+              "commitmentDisplayPrice" : "50.04",
+              "displayPrice" : "4.17",
+              "internalID" : "134BD890",
+              "isEnabled" : false
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "49.99",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "BD330FD6",
+          "introductoryOffers" : [
+
+          ],
+          "localizations" : [
+            {
+              "description" : "Ever needed to use AI Quiz more than once a month, or demo data from the store? If so, then this is for you!",
+              "displayName" : "Shoquiz+ Family",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "¿Alguna vez necesitaste usar AI Quiz más de una vez al mes, o datos de demostración de la tienda? ¡Si es así, esto es para ti!",
+              "displayName" : "Familia Shoquiz+",
+              "locale" : "es_MX"
+            }
+          ],
+          "productID" : "ShoquizPlus.Family",
+          "promotionalImageID" : "2D23054C",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Shoquiz+ Family",
+          "subscriptionGroupID" : "CF4F242B",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    },
+    {
+      "id" : "5ACFFBFE",
+      "localizations" : [
+
+      ],
+      "name" : "Shoquiz+ Monthly",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "billingPlans" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "commitmentDisplayPrice" : "4.99",
+              "displayPrice" : "4.99",
+              "internalID" : "2D8ED370",
+              "isEnabled" : true
+            }
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "646C4B96",
+          "introductoryOffer" : {
+            "billingPlanType" : "BILLED_UPFRONT",
+            "internalID" : "19C18DDB",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P2W"
+          },
+          "introductoryOffers" : [
+            {
+              "billingPlanType" : "BILLED_UPFRONT",
+              "internalID" : "19C18DDB",
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "subscriptionPeriod" : "P2W"
+            }
+          ],
+          "localizations" : [
+            {
+              "description" : "Ever needed to use AI Quiz more than once a month, or demo data from the store? If so, then this is for you!",
+              "displayName" : "Shoquiz+ Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "shoquizmon",
+          "promotionalImageID" : "429D0C61",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Shoquiz+ Monthly",
+          "subscriptionGroupID" : "5ACFFBFE",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "subscriptionSuiteGroups" : [
+
+  ],
+  "version" : {
+    "major" : 6,
+    "minor" : 3
+  }
+}

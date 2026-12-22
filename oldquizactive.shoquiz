@@ -1,0 +1,77 @@
+{
+    "title": "Chumash Shoreshim 103B - 121 Quiz",
+    "questions": {
+        "פ.ג.ע": {
+            "prompts": ["What is the meaning of פ.ג.ע?", "How do you translate פ.ג.ע?"],
+            "answers": ["encountering", "meeting", "reaching"]
+        },
+        "פ.ר.ע": {
+            "prompts": ["What is the meaning of פ.ר.ע?", "How do you translate פ.ר.ע?"],
+            "answers": ["leading", "ignoring", "neglecting"]
+        },
+        "ש.ב.ת": {
+            "prompts": ["What is the meaning of ש.ב.ת?", "How do you translate ש.ב.ת?"],
+            "answers": ["ceasing", "resting"]
+        },
+        "י.ס.פ": {
+            "prompts": ["What is the meaning of י.ס.פ?", "How do you translate י.ס.פ?"],
+            "answers": ["adding", "increasing"]
+        },
+        "ק.ש.ש": {
+            "prompts": ["What is the meaning of ק.ש.ש?", "How do you translate ק.ש.ש?"],
+            "answers": ["gathering", "assemble", "collecting"]
+        },
+        "ג.ר.ע": {
+            "prompts": ["What is the meaning of ג.ר.ע?", "How do you translate ג.ר.ע?"],
+            "answers": ["diminishing", "restraining", "keeping back"]
+        },
+        "כ.ב.ד": {
+            "prompts": ["What is the meaning of כ.ב.ד?", "How do you translate כ.ב.ד?"],
+            "answers": ["being heavy", "hard"]
+        },
+        "ש.ע.ה": {
+            "prompts": ["What is the meaning of ש.ע.ה?", "How do you translate ש.ע.ה?"],
+            "answers": ["looking", "gazing", "regarding"]
+        },
+        "פ.ו.צ": {
+            "prompts": ["What is the meaning of פ.ו.צ?", "How do you translate פ.ו.צ?"],
+            "answers": ["scattering", "spreading"]
+        },
+        "א.ו.צ": {
+            "prompts": ["What is the meaning of א.ו.צ?", "How do you translate א.ו.צ?"],
+            "answers": ["pressing", "urging", "hurrying"]
+        },
+        "כ.ל.ה": {
+            "prompts": ["What is the meaning of כ.ל.ה?", "How do you translate כ.ל.ה?"],
+            "answers": ["completing", "accomplishing", "finishing"]
+        },
+        "ל.ב.נ": {
+            "prompts": ["What is the meaning of ל.ב.נ?", "How do you translate ל.ב.נ?"],
+            "answers": ["making bricks"]
+        },
+        "ח.ט.א": {
+            "prompts": ["What is the meaning of ח.ט.א?", "How do you translate ח.ט.א?"],
+            "answers": ["sinning", "wrongdoing", "missing"]
+        },
+        "נ.צ.ב": {
+            "prompts": ["What is the meaning of נ.צ.ב?", "How do you translate נ.צ.ב?"],
+            "answers": ["standing", "upright"]
+        },
+        "ב.א.ש": {
+            "prompts": ["What is the meaning of ב.א.ש?", "How do you translate ב.א.ש?"],
+            "answers": ["being hated", "being disgusted", "being smelly"]
+        },
+        "ר.ע.ע": {
+            "prompts": ["What is the meaning of ר.ע.ע?", "How do you translate ר.ע.ע?"],
+            "answers": ["being bad", "evil"]
+        },
+        "ג.א.ל": {
+            "prompts": ["What is the meaning of ג.א.ל?", "How do you translate ג.א.ל?"],
+            "answers": ["redeeming", "ransoming", "avenging"]
+        },
+        "נ.ש.א": {
+            "prompts": ["What is the meaning of נ.ש.א?", "How do you translate נ.ש.א?"],
+            "answers": ["lifting up", "carrying"]
+        }
+    }
+}

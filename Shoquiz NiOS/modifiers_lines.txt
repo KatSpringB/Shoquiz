@@ -1,0 +1,79 @@
+138:        .sorted {
+599:        .sorted {
+649:        .interactiveDismissDisabled(false)
+681:        .navigationTitle(ProjectStore.meta(for: folder).name)
+682:        .navigationBarTitleDisplayMode(.inline)
+683:        .toolbar {
+709:        .onAppear { reload() }
+710:        .fileImporter(
+720:        .sheet(isPresented: $showAddLink) {
+726:        .sheet(isPresented: $showAddQuiz) {
+732:        .sheet(item: $previewURL) { wrapped in
+735:        .sheet(item: $shareURL) { wrapped in
+754:        .frame(maxWidth: .infinity)
+755:        .padding(.top, 60)
+803:        .buttonStyle(.plain)
+804:        .contextMenu {
+854:        .buttonStyle(.plain)
+855:        .contextMenu {
+940:        .navigationViewStyle(.stack)
+976:        .navigationViewStyle(.stack)
+3931:        .navigationViewStyle(.stack)
+3954:        .navigationViewStyle(.stack)
+3998:        .buttonStyle(.plain)
+4053:        .buttonStyle(.plain)
+4089:        .buttonStyle(.plain)
+4131:        .buttonStyle(.plain)
+4175:        .buttonStyle(.plain)
+4204:        .buttonStyle(.plain)
+4368:        .buttonStyle(.plain)
+4369:        .contextMenu {
+4411:        .buttonStyle(.plain)
+4412:        .swipeActions(edge: .trailing) {
+4420:        .swipeActions(edge: .leading) {
+4456:        .buttonStyle(.plain)
+4480:        .buttonStyle(.plain)
+4831:        .onAppear {
+4834:        .onChange(of: librarySearchText) { newValue in
+4840:        .onChange(of: librarySearchText) { newValue in
+4846:        .onChange(of: librarySearchText) { newValue in
+4852:        .onReceive(NotificationCenter.default.publisher(for: .shoquizSwitchTab)) { note in
+4861:        .onReceive(NotificationCenter.default.publisher(for: .shoquizOpenFile)) { note in
+4869:        .onFourFingerLongPress {
+4872:        .fullScreenCover(isPresented: $showDebugEverything) {
+4898:        .fullScreenCover(isPresented: $showIOS15Onboarding) {
+4913:        .onAppear {
+4972:        .searchable(text: $librarySearchText)
+4973:        .modifier(NonscrollTabBarModifier(nonscroll: nonscroll))
+4974:        .tabViewSearchActivation(.searchTabSelection)
+5859:        .buttonStyle(.plain)
+5883:        .buttonStyle(.plain)
+5947:        .buttonStyle(.plain)
+5948:        .contextMenu {
+5988:        .buttonStyle(.plain)
+5989:        .contextMenu {
+5992:        .swipeActions {
+6318:        .navigationTitle(
+6324:        .modifier(
+6330:        .modifier(
+6338:        .modifier(
+6361:        .onReceive(
+6382:        .sheet(isPresented: $showStore) {
+6386:        .sheet(isPresented: $showSettings) {
+6395:        .sheet(isPresented: $showmember) {
+6399:        .sheet(isPresented: $filepci) {
+6403:        .fullScreenCover(isPresented: $showParentGate) {
+6409:        .sheet(isPresented: $showParentSettings) {
+6417:        .fullScreenCover(isPresented: $showParentMaker) {
+6440:        .sheet(isPresented: $showStats) {
+6467:        .sheet(item: Binding<IdentifiableURL?>(
+6474:        .sheet(item: Binding<IdentifiableURL?>(
+6485:        .sheet(isPresented: $showSubjectQuizPicker) {
+6497:        .overlay {
+6515:        .alert("Couldn't Build Quiz", isPresented: $subjectQuizFailed) {
+6521:        .alert("New Folder", isPresented: $showNewFolderAlert) {
+6530:        .alert(
+6549:        .modifier(
+6563:        .fileImporter(
+6594:        .confirmationDialog(   
+7425:        .sheet(isPresented: $showHTMLPreview) {

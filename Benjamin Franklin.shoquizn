@@ -1,0 +1,44 @@
+{
+    "title": "Benjamin Franklin",
+    "questions": {
+        "What is the name of Benjamin Franklin's Almanac?": {
+            "type": [
+                "typed"
+            ],
+            "prompts": [
+                "What is the name of Benjamin Franklin's Almanac?"
+            ],
+            "answers": [
+                "Poor Richard's Almanac"
+            ]
+        },
+        "When was Benjamin Franklin Born?": {
+            "type": [
+                "2choice"
+            ],
+            "prompts": [
+                "When was Benjamin Franklin Born?"
+            ],
+            "checkanswers": [
+                "1706"
+            ],
+            "wronganswers": [
+                "1703, 1720, 1700"
+            ]
+        },
+        "Was Benjamin Franklin a newspaperman?": {
+            "type": [
+                "2choice"
+            ],
+            "prompts": [
+                "Was Benjamin Franklin a newspaperman?"
+            ],
+            "checkanswers": [
+                "Yes"
+            ],
+            "wronganswers": [
+                "No"
+            ]
+        }
+    }
+}

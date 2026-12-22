@@ -1,0 +1,32 @@
+{
+    "title": "Physics Fundamentals",
+    "questions": {
+        "What force pulls objects toward Earth?": {
+            "type": ["typed"],
+            "prompts": ["What force pulls objects toward Earth?"],
+            "answers": ["Gravity"]
+        },
+        "Explain what energy is.": {
+            "type": ["explain"],
+            "prompts": ["Explain what energy is."],
+            "answers": ["Energy is the capacity to cause change or do work. It can exist in many forms, including kinetic, potential, thermal, chemical, and electrical energy."]
+        },
+        "Which travels faster in a vacuum?": {
+            "type": ["2choice"],
+            "prompts": ["Which travels faster in a vacuum?"],
+            "checkanswers": ["Light"],
+            "wronganswers": ["Sound, Water, Air"]
+        },
+        "Does friction generally oppose motion between surfaces?": {
+            "type": ["2choice"],
+            "prompts": ["Does friction generally oppose motion between surfaces?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What is the SI unit of force?": {
+            "type": ["typed"],
+            "prompts": ["What is the SI unit of force?"],
+            "answers": ["Newton"]
+        }
+    }
+}

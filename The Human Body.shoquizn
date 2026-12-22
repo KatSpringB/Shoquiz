@@ -1,0 +1,32 @@
+{
+    "title": "The Human Body",
+    "questions": {
+        "What organ pumps blood throughout the body?": {
+            "type": ["typed"],
+            "prompts": ["What organ pumps blood throughout the body?"],
+            "answers": ["The heart"]
+        },
+        "Explain the main job of the lungs.": {
+            "type": ["explain"],
+            "prompts": ["Explain the main job of the lungs."],
+            "answers": ["The lungs exchange gases between the air and the blood. They take in oxygen and remove carbon dioxide from the body."]
+        },
+        "Which organ is primarily responsible for thinking and controlling the nervous system?": {
+            "type": ["2choice"],
+            "prompts": ["Which organ is primarily responsible for thinking and controlling the nervous system?"],
+            "checkanswers": ["Brain"],
+            "wronganswers": ["Heart, Liver, Stomach"]
+        },
+        "Do bones help protect internal organs?": {
+            "type": ["2choice"],
+            "prompts": ["Do bones help protect internal organs?"],
+            "checkanswers": ["Yes"],
+            "wronganswers": ["No"]
+        },
+        "What is the largest organ of the human body?": {
+            "type": ["typed"],
+            "prompts": ["What is the largest organ of the human body?"],
+            "answers": ["Skin"]
+        }
+    }
+}

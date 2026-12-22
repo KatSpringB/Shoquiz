@@ -1,0 +1,349 @@
+{
+    "title": "Shorashim Bee Part 1",
+    "questions": {
+        "אב": {
+            "prompts": [
+                "Definition of אב"
+            ],
+            "answers": [
+                "father"
+            ]
+        },
+        "אבן": {
+            "prompts": [
+                "Definition of אבן"
+            ],
+            "answers": [
+                "stone"
+            ]
+        },
+        "אדון": {
+            "prompts": [
+                "Definition of אדון"
+            ],
+            "answers": [
+                "master"
+            ]
+        },
+        "אדם": {
+            "prompts": [
+                "Definition of אדם"
+            ],
+            "answers": [
+                "man"
+            ]
+        },
+        "אדמה": {
+            "prompts": [
+                "Definition of אדמה"
+            ],
+            "answers": [
+                "ground / land"
+            ]
+        },
+        "אהב": {
+            "prompts": [
+                "Definition of אהב"
+            ],
+            "answers": [
+                "love"
+            ]
+        },
+        "אוהל": {
+            "prompts": [
+                "Definition of אוהל"
+            ],
+            "answers": [
+                "tent"
+            ]
+        },
+        "או": {
+            "prompts": [
+                "Definition of או"
+            ],
+            "answers": [
+                "or"
+            ]
+        },
+        "אולי": {
+            "prompts": [
+                "Definition of אולי"
+            ],
+            "answers": [
+                "maybe"
+            ]
+        },
+        "אותו": {
+            "prompts": [
+                "Definition of אותו"
+            ],
+            "answers": [
+                "him"
+            ]
+        },
+        "אח": {
+            "prompts": [
+                "Defintion of אח"
+            ],
+            "answers": [
+                "brother"
+            ]
+        },
+        "אחות": {
+            "prompts": [
+                "Definition of אחות"
+            ],
+            "answers": [
+                "sister"
+            ]
+        },
+        "אחד": {
+            "prompts": [
+                "Definition of אחד"
+            ],
+            "answers": [
+                "one"
+            ]
+        },
+        "אחר (ah-chair)": {
+            "prompts": [
+                "definition of אחר"
+            ],
+            "answers": [
+                "other"
+            ]
+        },
+        "אחר (ah-char)": {
+            "prompts": [
+                "Definition of אחר"
+            ],
+            "answers": [
+                "after"
+            ]
+        },
+        "אויב": {
+            "prompts": [
+                "Definition of אויב"
+            ],
+            "answers": [
+                "enemy"
+            ]
+        },
+        "איל": {
+            "prompts": [
+                "Definition of איל"
+            ],
+            "answers": [
+                "ram"
+            ]
+        },
+        "אין": {
+            "prompts": [
+                "Definition of אין"
+            ],
+            "answers": [
+                "nothing / is not"
+            ]
+        },
+        "איש": {
+            "prompts": [
+                "Definition of איש"
+            ],
+            "answers": [
+                "man"
+            ]
+        },
+        "אך": {
+            "prompts": [
+                "Definition of אך"
+            ],
+            "answers": [
+                "only"
+            ]
+        },
+        "אכל": {
+            "prompts": [
+                "Definition of אכל"
+            ],
+            "answers": [
+                "ate"
+            ]
+        },
+        "אל (el)": {
+            "prompts": [
+                "Definition of אל"
+            ],
+            "answers": [
+                "to / toward"
+            ]
+        },
+        "(al) אל": {
+            "prompts": [
+                "Definition of אל"
+            ],
+            "answers": [
+                "no / do not"
+            ]
+        },
+        "אלה": {
+            "prompts": [
+                "Definition of אלה"
+            ],
+            "answers": [
+                "these"
+            ]
+        },
+        "אלף": {
+            "prompts": [
+                "Definition of אלף"
+            ],
+            "answers": [
+                "1000"
+            ]
+        },
+        "(eem) אם": {
+            "prompts": [
+                "Definition of אם"
+            ],
+            "answers": [
+                "if"
+            ]
+        },
+        "(aim) אם": {
+            "prompts": [
+                "Definition of אם"
+            ],
+            "answers": [
+                "mother"
+            ]
+        },
+        "אמה": {
+            "prompts": [
+                "Definition of אמה"
+            ],
+            "answers": [
+                "cubit"
+            ]
+        },
+        "אמר": {
+            "prompts": [
+                "Definition of אמר"
+            ],
+            "answers": [
+                "said"
+            ]
+        },
+        "אני": {
+            "prompts": [
+                "Definition of אני"
+            ],
+            "answers": [
+                "I / myself"
+            ]
+        },
+        "אנוכי": {
+            "prompts": [
+                "Definition of אנוכי"
+            ],
+            "answers": [
+                "I"
+            ]
+        },
+        "אנשים": {
+            "prompts": [
+                "Definition of אנשים"
+            ],
+            "answers": [
+                "men"
+            ]
+        },
+        "אסף": {
+            "prompts": [
+                "Definition of אסף"
+            ],
+            "answers": [
+                "gathered"
+            ]
+        },
+        "אף": {
+            "prompts": [
+                "Definition of אף"
+            ],
+            "answers": [
+                "nose, anger, also"
+            ]
+        },
+        "ארבע": {
+            "prompts": [
+                "Definition of ארבע"
+            ],
+            "answers": [
+                "four"
+            ]
+        },
+        "ארץ": {
+            "prompts": [
+                "Definition of ארץ"
+            ],
+            "answers": [
+                "land / earth"
+            ]
+        },
+        "אש": {
+            "prompts": [
+                "Definition of אש"
+            ],
+            "answers": [
+                "fire"
+            ]
+        },
+        "(ee-sheh) אשה": {
+            "prompts": [
+                "Definition of אשה"
+            ],
+            "answers": [
+                "offering by fire"
+            ]
+        },
+        "(ee-shah)  אשה": {
+            "prompts": [
+                "Definition of אשה"
+            ],
+            "answers": [
+                "woman / wife"
+            ]
+        },
+        "אשר": {
+            "prompts": [
+                "Definition of אשר"
+            ],
+            "answers": [
+                "that"
+            ]
+        },
+        "אתה": {
+            "prompts": [
+                "Definition of אתה"
+            ],
+            "answers": [
+                "you (for a male)"
+            ]
+        },
+        "אתו": {
+            "prompts": [
+                "Definition of אתו"
+            ],
+            "answers": [
+                "with him"
+            ]
+        },
+        "אתם": {
+            "prompts": [
+                "Definition of אתם"
+            ],
+            "answers": [
+                "you (for a group of males)"
+            ]
+        }
+    }
+}

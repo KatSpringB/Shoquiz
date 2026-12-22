@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "ShoQuiz",
+  "version": "1.0",
+  "description": "Shoquiz for Chrome",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "128.png",
+      "1024": "1024.png"
+    }
+  }
+}

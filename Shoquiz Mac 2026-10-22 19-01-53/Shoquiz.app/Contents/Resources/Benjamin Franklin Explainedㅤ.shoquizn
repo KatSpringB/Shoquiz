@@ -1,0 +1,55 @@
+{
+    "title": "Benjamin Franklin Explained",
+    "questions": {
+        "What is the name of Benjamin Franklin's Almanac?": {
+            "type": [
+                "typed"
+            ],
+            "prompts": [
+                "What is the name of Benjamin Franklin's Almanac?"
+            ],
+            "answers": [
+                "Poor Richard's Almanac"
+            ]
+        },
+        "Say something true about Benjamin Franklin.": {
+            "type": [
+                "explain"
+            ],
+            "prompts": [
+                "Say something true about Benjamin Franklin."
+            ],
+            "answers": [
+                "Benjamin Franklin (1706–1790) was an American Founding Father, inventor, writer, diplomat, and scientist known for helping draft the Declaration of Independence and for his experiments with electricity."
+            ]
+        },
+        "When was Benjamin Franklin Born?": {
+            "type": [
+                "2choice"
+            ],
+            "prompts": [
+                "When was Benjamin Franklin Born?"
+            ],
+            "checkanswers": [
+                "1706"
+            ],
+            "wronganswers": [
+                "1703, 1720, 1700"
+            ]
+        },
+        "Was Benjamin Franklin a newspaperman?": {
+            "type": [
+                "2choice"
+            ],
+            "prompts": [
+                "Was Benjamin Franklin a newspaperman?"
+            ],
+            "checkanswers": [
+                "Yes"
+            ],
+            "wronganswers": [
+                "No"
+            ]
+        }
+    }
+}

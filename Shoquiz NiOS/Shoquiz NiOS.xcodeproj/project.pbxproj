@@ -1,0 +1,1815 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B7FC38B7947E8F8741C65E9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BCD43A51135FB1D3FA3D83B1 /* WidgetKit.framework */; };
+		1A0BEFDD11A4B93F676115D8 /* ShoquizWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DDAD3F673035E27C00B35C06 /* ShoquizWidgetsExtension.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		30FE6548F3325FEA6D048899 /* Stickers.xcstickers in Resources */ = {isa = PBXBuildFile; fileRef = C6B882BAB2E157EF7F6F126A /* Stickers.xcstickers */; };
+		38EB8D06BF4FC8CBA7158A6F /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4D9B8B4EB7CE9245721970C5 /* WebKit.framework */; };
+		3CDF3436E6427716BC1D044E /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A15194FCF264B99EA0D75F1 /* SwiftUI.framework */; };
+		5B3151A38C340842464F112E /* ShoquizStickers StickerPackExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DDFFA882304DB630005D0237 /* ShoquizStickers StickerPackExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		617D2D3A0F33DB1B36E38004 /* Stickers.xcstickers in Resources */ = {isa = PBXBuildFile; fileRef = C6B882BAB2E157EF7F6F126A /* Stickers.xcstickers */; };
+		7096C1A82F1FAF11EB6FFFF0 /* quiz.png in Resources */ = {isa = PBXBuildFile; fileRef = C0241E6534650DC7FFB51FE9 /* quiz.png */; };
+		C5C5E7750A65648E70566170 /* ShoquizNFilesFormat.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DD88595E30485CAD002D75EB /* ShoquizNFilesFormat.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DDB54CCC30B9DB0D00EC0157 /* Shoquiz AC.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = DDB54CC030B9DB0C00EC0157 /* Shoquiz AC.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DDBB38C630B390C900001FC4 /* Shoquiz Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = DDBB38A830B390C800001FC4 /* Shoquiz Watch App.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DDBB38EA30B3D28700001FC4 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BCD43A51135FB1D3FA3D83B1 /* WidgetKit.framework */; };
+		DDBB38EB30B3D28700001FC4 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2A15194FCF264B99EA0D75F1 /* SwiftUI.framework */; };
+		DDBB38F630B3D28900001FC4 /* ShoquizeExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DDBB38E930B3D28700001FC4 /* ShoquizeExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DDBF0A6530B35E3600164979 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = DDBF0A6430B35E3600164979 /* ZIPFoundation */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0233B73269B2CF4A84609723 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDAD3F663035E27C00B35C06;
+			remoteInfo = ShoquizWidgetsExtension;
+		};
+		592EB52B7007AC44C6F95493 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDEB9C6C2FDEBDAD00F07A03;
+			remoteInfo = Shoquiz;
+		};
+		76A63C737950FFC6137227AC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDEB9C6C2FDEBDAD00F07A03;
+			remoteInfo = Shoquiz;
+		};
+		A07A5884657A762594CF3ADB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD88595D30485CAD002D75EB;
+			remoteInfo = ShoquizNFilesFormat;
+		};
+		DDB54CCA30B9DB0D00EC0157 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDB54CBF30B9DB0C00EC0157;
+			remoteInfo = "Shoquiz AC";
+		};
+		DDBB38C430B390C900001FC4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDBB38A730B390C800001FC4;
+			remoteInfo = "Shoquize Watch App";
+		};
+		DDBB38F430B3D28900001FC4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDBB38E830B3D28700001FC4;
+			remoteInfo = ShoquizeExtension;
+		};
+		F6C7E0825BE1A5F4D42780A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DDFFA881304DB630005D0237;
+			remoteInfo = "ShoquizStickers StickerPackExtension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6C64B41A106DA01D6A2330B5 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				5B3151A38C340842464F112E /* ShoquizStickers StickerPackExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+		955CF18859E5EF14F99B0DAA /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolder = Product;
+			files = (
+			);
+			name = "Embed ExtensionKit Extensions";
+		};
+		C92278CC8A3E39EE3FE9CB7A /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolder = Product;
+			files = (
+				DDB54CCC30B9DB0D00EC0157 /* Shoquiz AC.app in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+		};
+		DDBB38CA30B390C900001FC4 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolder = Product;
+			files = (
+				DDBB38C630B390C900001FC4 /* Shoquiz Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+		};
+		DDBB38FB30B3D28900001FC4 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				DDBB38F630B3D28900001FC4 /* ShoquizeExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+		F801D05CC54F85AD9E16E657 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				C5C5E7750A65648E70566170 /* ShoquizNFilesFormat.appex in Embed Foundation Extensions */,
+				1A0BEFDD11A4B93F676115D8 /* ShoquizWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1609A6D9D9DDB32DAD20AE58 /* Shoquiz copy-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Shoquiz copy-Info.plist"; path = "/Users/usergeneric/Documents/squiz/Shoquiz NiOS/Shoquiz copy-Info.plist"; sourceTree = "<absolute>"; };
+		27C8E12B36FDC0138A15A7D4 /* Shoquiz.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; name = Shoquiz.storekit; path = "Shoquiz NiOS/Shoquiz.storekit"; sourceTree = "<group>"; };
+		2A15194FCF264B99EA0D75F1 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		4D9B8B4EB7CE9245721970C5 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.0.sdk/System/iOSSupport/System/Library/Frameworks/WebKit.framework; sourceTree = DEVELOPER_DIR; };
+		9A414F8F088B27D073521360 /* ShoquizWidgetsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShoquizWidgetsExtension.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000001 /* ShoquizBuild.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = ShoquizBuild.xcconfig; sourceTree = "<group>"; };
+		AB69BD644FB3A7026E78BA4C /* Shoquiz NiOS copy2-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Shoquiz NiOS copy2-Info.plist"; path = "/Users/usergeneric/Documents/squiz/Shoquiz NiOS/Shoquiz NiOS copy2-Info.plist"; sourceTree = "<absolute>"; };
+		BCD43A51135FB1D3FA3D83B1 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		C0241E6534650DC7FFB51FE9 /* quiz.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = quiz.png; path = ../quiz.png; sourceTree = "<group>"; };
+		C6B882BAB2E157EF7F6F126A /* Stickers.xcstickers */ = {isa = PBXFileReference; lastKnownFileType = folder.stickers; name = Stickers.xcstickers; path = "ShoquizStickers StickerPackExtension/Stickers.xcstickers"; sourceTree = "<group>"; };
+		DD88595E30485CAD002D75EB /* ShoquizNFilesFormat.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShoquizNFilesFormat.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDAD3F673035E27C00B35C06 /* ShoquizWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShoquizWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDB54CC030B9DB0C00EC0157 /* Shoquiz AC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Shoquiz AC.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDBB38A830B390C800001FC4 /* Shoquiz Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Shoquiz Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDBB38E930B3D28700001FC4 /* ShoquizeExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShoquizeExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDBB38FE30B3D2EB00001FC4 /* Shoquiz Watch AppRelease.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Shoquiz Watch AppRelease.entitlements"; sourceTree = "<group>"; };
+		DDBB38FF30B3D30600001FC4 /* ShoquizeExtensionRelease.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ShoquizeExtensionRelease.entitlements; sourceTree = "<group>"; };
+		DDC44B1330B30764001FBA2A /* ShoquizUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShoquizUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDC44B1F30B3077E001FBA2A /* ShoquizUnItTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShoquizUnItTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDEB9C6D2FDEBDAD00F07A03 /* Shoquiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shoquiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDFFA87F304DB630005D0237 /* ShoquizStickers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShoquizStickers.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDFFA882304DB630005D0237 /* ShoquizStickers StickerPackExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "ShoquizStickers StickerPackExtension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEAB773FEBF17CF4F7FFBDB2 /* QuickLook.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuickLook.framework; path = System/Library/Frameworks/QuickLook.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		844F36CD60A8806B9005DFBC /* Exceptions for "ShoquizWidgets" folder in "ShoquizWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DDAD3F663035E27C00B35C06 /* ShoquizWidgetsExtension */;
+		};
+		B43C194BF7421E4EE9D01348 /* Exceptions for "Shoquiz NiOS" folder in "ShoquizWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				SharedWidgetData.swift,
+			);
+			target = DDAD3F663035E27C00B35C06 /* ShoquizWidgetsExtension */;
+		};
+		DDB54CBA30B9B70B00EC0157 /* Exceptions for "Shoquiz NiOS" folder in "Shoquiz" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Benjamin Franklin Explainedㅤ.shoquizn",
+				"bita is.shoquizn",
+				file.tvx,
+				formats.shoquizn,
+				Shoquiz_Commentary_Detergent_Obsession.shoquizn,
+			);
+			target = DDEB9C6C2FDEBDAD00F07A03 /* Shoquiz */;
+		};
+		DDB54CD030B9DB0D00EC0157 /* Exceptions for "Shoquiz AC" folder in "Shoquiz AC" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DDB54CBF30B9DB0C00EC0157 /* Shoquiz AC */;
+		};
+		DDBB38DE30B397F900001FC4 /* Exceptions for "Shoquiz NiOS" folder in "Shoquiz Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"App Icons/AppIcon.icon",
+			);
+			target = DDBB38A730B390C800001FC4 /* Shoquiz Watch App */;
+		};
+		DDBB38FA30B3D28900001FC4 /* Exceptions for "Shoquize" folder in "ShoquizeExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DDBB38E830B3D28700001FC4 /* ShoquizeExtension */;
+		};
+		DDBB390330B3D32600001FC4 /* Exceptions for "Shoquize Watch App" folder in "ShoquizeExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				SharedWatchQuiz.swift,
+				WatchQuizStyle.swift,
+			);
+			target = DDBB38E830B3D28700001FC4 /* ShoquizeExtension */;
+		};
+		F7172733B54BC8F2C78762A3 /* Exceptions for "ShoquizNFilesFormat" folder in "ShoquizNFilesFormat" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DD88595D30485CAD002D75EB /* ShoquizNFilesFormat */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		09F879A36691ACBB01BB7C62 /* ShoquizNFilesFormat */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7172733B54BC8F2C78762A3 /* Exceptions for "ShoquizNFilesFormat" folder in "ShoquizNFilesFormat" target */,
+			);
+			path = ShoquizNFilesFormat;
+			sourceTree = "<group>";
+		};
+		86069B1D212391C6A95223D0 /* Shoquiz NiOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DDB54CBA30B9B70B00EC0157 /* Exceptions for "Shoquiz NiOS" folder in "Shoquiz" target */,
+				DDBB38DE30B397F900001FC4 /* Exceptions for "Shoquiz NiOS" folder in "Shoquiz Watch App" target */,
+				B43C194BF7421E4EE9D01348 /* Exceptions for "Shoquiz NiOS" folder in "ShoquizWidgetsExtension" target */,
+			);
+			path = "Shoquiz NiOS";
+			sourceTree = "<group>";
+		};
+		B22E528CD69CA3D8F1FE809B /* ShoquizUnItTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShoquizUnItTests;
+			sourceTree = "<group>";
+		};
+		BC660867553367D4DFF69222 /* ShoquizUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShoquizUITests;
+			sourceTree = "<group>";
+		};
+		DDB54CC130B9DB0C00EC0157 /* Shoquiz AC */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DDB54CD030B9DB0D00EC0157 /* Exceptions for "Shoquiz AC" folder in "Shoquiz AC" target */,
+			);
+			path = "Shoquiz AC";
+			sourceTree = "<group>";
+		};
+		DDBB38A930B390C800001FC4 /* Shoquize Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DDBB390330B3D32600001FC4 /* Exceptions for "Shoquize Watch App" folder in "ShoquizeExtension" target */,
+			);
+			path = "Shoquize Watch App";
+			sourceTree = "<group>";
+		};
+		DDBB38B730B390C900001FC4 /* Shoquize Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Shoquize Watch AppTests";
+			sourceTree = "<group>";
+		};
+		DDBB38C130B390C900001FC4 /* Shoquize Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Shoquize Watch AppUITests";
+			sourceTree = "<group>";
+		};
+		DDBB38EC30B3D28700001FC4 /* Shoquize */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DDBB38FA30B3D28900001FC4 /* Exceptions for "Shoquize" folder in "ShoquizeExtension" target */,
+			);
+			path = Shoquize;
+			sourceTree = "<group>";
+		};
+		F46CE110FB0AF2075D20D70E /* ShoquizWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				844F36CD60A8806B9005DFBC /* Exceptions for "ShoquizWidgets" folder in "ShoquizWidgetsExtension" target */,
+			);
+			path = ShoquizWidgets;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		30B67A4E09B95299698595BA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		33890DB5474D854E308EB364 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		5F2AA06662AF0DDD6034A77D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				38EB8D06BF4FC8CBA7158A6F /* WebKit.framework in Frameworks */,
+				DDBF0A6530B35E3600164979 /* ZIPFoundation in Frameworks */,
+			);
+		};
+		9401B04ADF4B0E81220C3BD7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				3CDF3436E6427716BC1D044E /* SwiftUI.framework in Frameworks */,
+				0B7FC38B7947E8F8741C65E9 /* WidgetKit.framework in Frameworks */,
+			);
+		};
+		9F95D79FE97BC9E9B699CE12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		DDB54CBD30B9DB0C00EC0157 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		DDBB38A530B390C800001FC4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		DDBB38E630B3D28700001FC4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				DDBB38EB30B3D28700001FC4 /* SwiftUI.framework in Frameworks */,
+				DDBB38EA30B3D28700001FC4 /* WidgetKit.framework in Frameworks */,
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		156D4B4CC9526D4D1CEDE09F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4D9B8B4EB7CE9245721970C5 /* WebKit.framework */,
+				BCD43A51135FB1D3FA3D83B1 /* WidgetKit.framework */,
+				2A15194FCF264B99EA0D75F1 /* SwiftUI.framework */,
+				DEAB773FEBF17CF4F7FFBDB2 /* QuickLook.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6618BFD20D065694D7426251 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* ShoquizBuild.xcconfig */,
+				DDBB38FF30B3D30600001FC4 /* ShoquizeExtensionRelease.entitlements */,
+				DDBB38FE30B3D2EB00001FC4 /* Shoquiz Watch AppRelease.entitlements */,
+				27C8E12B36FDC0138A15A7D4 /* Shoquiz.storekit */,
+				C0241E6534650DC7FFB51FE9 /* quiz.png */,
+				9A414F8F088B27D073521360 /* ShoquizWidgetsExtension.entitlements */,
+				86069B1D212391C6A95223D0 /* Shoquiz NiOS */,
+				F46CE110FB0AF2075D20D70E /* ShoquizWidgets */,
+				09F879A36691ACBB01BB7C62 /* ShoquizNFilesFormat */,
+				BC660867553367D4DFF69222 /* ShoquizUITests */,
+				B22E528CD69CA3D8F1FE809B /* ShoquizUnItTests */,
+				DDBB38A930B390C800001FC4 /* Shoquize Watch App */,
+				DDBB38B730B390C900001FC4 /* Shoquize Watch AppTests */,
+				DDBB38C130B390C900001FC4 /* Shoquize Watch AppUITests */,
+				DDBB38EC30B3D28700001FC4 /* Shoquize */,
+				DDB54CC130B9DB0C00EC0157 /* Shoquiz AC */,
+				DDEB9C6E2FDEBDAD00F07A03 /* Products */,
+				83A90B50A8E01EE0BCB94CF6 /* Products */,
+				156D4B4CC9526D4D1CEDE09F /* Frameworks */,
+				AB69BD644FB3A7026E78BA4C /* Shoquiz NiOS copy2-Info.plist */,
+				C6B882BAB2E157EF7F6F126A /* Stickers.xcstickers */,
+				1609A6D9D9DDB32DAD20AE58 /* Shoquiz copy-Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		83A90B50A8E01EE0BCB94CF6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DDEB9C6E2FDEBDAD00F07A03 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DDEB9C6D2FDEBDAD00F07A03 /* Shoquiz.app */,
+				DDAD3F673035E27C00B35C06 /* ShoquizWidgetsExtension.appex */,
+				DD88595E30485CAD002D75EB /* ShoquizNFilesFormat.appex */,
+				DDFFA87F304DB630005D0237 /* ShoquizStickers.app */,
+				DDFFA882304DB630005D0237 /* ShoquizStickers StickerPackExtension.appex */,
+				DDC44B1330B30764001FBA2A /* ShoquizUITests.xctest */,
+				DDC44B1F30B3077E001FBA2A /* ShoquizUnItTests.xctest */,
+				DDBB38A830B390C800001FC4 /* Shoquiz Watch App.app */,
+				DDBB38E930B3D28700001FC4 /* ShoquizeExtension.appex */,
+				DDB54CC030B9DB0C00EC0157 /* Shoquiz AC.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD88595D30485CAD002D75EB /* ShoquizNFilesFormat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99AE2DF2638D68CCA3C5AB95 /* Build configuration list for PBXNativeTarget "ShoquizNFilesFormat" */;
+			buildPhases = (
+				A8C72E04B62E9FCF5B95C2F3 /* Sources */,
+				33890DB5474D854E308EB364 /* Frameworks */,
+				5C0D5FF56CC2C6A2F518DB2E /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				09F879A36691ACBB01BB7C62 /* ShoquizNFilesFormat */,
+			);
+			name = ShoquizNFilesFormat;
+			productName = ShoquizNFilesFormat;
+			productReference = DD88595E30485CAD002D75EB /* ShoquizNFilesFormat.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DDAD3F663035E27C00B35C06 /* ShoquizWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC455FB9B4F5784877C5FFE6 /* Build configuration list for PBXNativeTarget "ShoquizWidgetsExtension" */;
+			buildPhases = (
+				26518572FBFEA33746E03D40 /* Sources */,
+				9401B04ADF4B0E81220C3BD7 /* Frameworks */,
+				36419032EBA546F711F14521 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				F46CE110FB0AF2075D20D70E /* ShoquizWidgets */,
+			);
+			name = ShoquizWidgetsExtension;
+			productName = ShoquizWidgetsExtension;
+			productReference = DDAD3F673035E27C00B35C06 /* ShoquizWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DDB54CBF30B9DB0C00EC0157 /* Shoquiz AC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDB54CCD30B9DB0D00EC0157 /* Build configuration list for PBXNativeTarget "Shoquiz AC" */;
+			buildPhases = (
+				DDB54CBC30B9DB0C00EC0157 /* Sources */,
+				DDB54CBD30B9DB0C00EC0157 /* Frameworks */,
+				DDB54CBE30B9DB0C00EC0157 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				DDB54CC130B9DB0C00EC0157 /* Shoquiz AC */,
+			);
+			name = "Shoquiz AC";
+			productName = "Shoquiz AC";
+			productReference = DDB54CC030B9DB0C00EC0157 /* Shoquiz AC.app */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		DDBB38A730B390C800001FC4 /* Shoquiz Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDBB38C730B390C900001FC4 /* Build configuration list for PBXNativeTarget "Shoquiz Watch App" */;
+			buildPhases = (
+				DDBB38A430B390C800001FC4 /* Sources */,
+				DDBB38A530B390C800001FC4 /* Frameworks */,
+				DDBB38A630B390C800001FC4 /* Resources */,
+				DDBB38FB30B3D28900001FC4 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DDBB38F530B3D28900001FC4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DDBB38A930B390C800001FC4 /* Shoquize Watch App */,
+			);
+			name = "Shoquiz Watch App";
+			productName = "Shoquize Watch App";
+			productReference = DDBB38A830B390C800001FC4 /* Shoquiz Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DDBB38E830B3D28700001FC4 /* ShoquizeExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DDBB38F730B3D28900001FC4 /* Build configuration list for PBXNativeTarget "ShoquizeExtension" */;
+			buildPhases = (
+				DDBB38E530B3D28700001FC4 /* Sources */,
+				DDBB38E630B3D28700001FC4 /* Frameworks */,
+				DDBB38E730B3D28700001FC4 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				DDBB38EC30B3D28700001FC4 /* Shoquize */,
+			);
+			name = ShoquizeExtension;
+			productName = ShoquizeExtension;
+			productReference = DDBB38E930B3D28700001FC4 /* ShoquizeExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		DDC44B1230B30764001FBA2A /* ShoquizUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A7599D7B6C20BB856051461 /* Build configuration list for PBXNativeTarget "ShoquizUITests" */;
+			buildPhases = (
+				4EB57BE703CB34C74B864049 /* Sources */,
+				9F95D79FE97BC9E9B699CE12 /* Frameworks */,
+				6A9368FA5D8147E3B2DB0ACA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CAE6EA52E9C3C0289BAAEE91 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BC660867553367D4DFF69222 /* ShoquizUITests */,
+			);
+			name = ShoquizUITests;
+			productName = ShoquizUITests;
+			productReference = DDC44B1330B30764001FBA2A /* ShoquizUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		DDC44B1E30B3077E001FBA2A /* ShoquizUnItTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DA5DEA41942CA3C5C3F9AAA /* Build configuration list for PBXNativeTarget "ShoquizUnItTests" */;
+			buildPhases = (
+				CA7B68FF6BF414A8B8B77903 /* Sources */,
+				30B67A4E09B95299698595BA /* Frameworks */,
+				DFB7607EBF4EC25A6154F69D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				108F158D96E1DA4C22DE1F16 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B22E528CD69CA3D8F1FE809B /* ShoquizUnItTests */,
+			);
+			name = ShoquizUnItTests;
+			productName = ShoquizUnItTests;
+			productReference = DDC44B1F30B3077E001FBA2A /* ShoquizUnItTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DDEB9C6C2FDEBDAD00F07A03 /* Shoquiz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21A67E3689F37181B93C344B /* Build configuration list for PBXNativeTarget "Shoquiz" */;
+			buildPhases = (
+				56E077F9CE9766E7E87281E3 /* Sources */,
+				5F2AA06662AF0DDD6034A77D /* Frameworks */,
+				2A3BBBE31BAE661164BA8694 /* Resources */,
+				F801D05CC54F85AD9E16E657 /* Embed Foundation Extensions */,
+				955CF18859E5EF14F99B0DAA /* Embed ExtensionKit Extensions */,
+				C92278CC8A3E39EE3FE9CB7A /* Embed App Clips */,
+				DDBB38CA30B390C900001FC4 /* Embed Watch Content */,
+				8D364F34596250BF60AD05F8 /* Dequarintine App Bundle */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F17D9FEA541DF2B86C269D74 /* PBXTargetDependency */,
+				F2F0689F2CFF48547D87AC5D /* PBXTargetDependency */,
+				DDBB38C530B390C900001FC4 /* PBXTargetDependency */,
+				DDB54CCB30B9DB0D00EC0157 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				86069B1D212391C6A95223D0 /* Shoquiz NiOS */,
+			);
+			name = Shoquiz;
+			packageProductDependencies = (
+				DDBF0A6430B35E3600164979 /* ZIPFoundation */,
+			);
+			productName = Shoquiz;
+			productReference = DDEB9C6D2FDEBDAD00F07A03 /* Shoquiz.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DDFFA87E304DB630005D0237 /* ShoquizStickers */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAA8B3145EED407AD6741525 /* Build configuration list for PBXNativeTarget "ShoquizStickers" */;
+			buildPhases = (
+				40B88B2EA71B7704DFD65537 /* Resources */,
+				6C64B41A106DA01D6A2330B5 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				76621F2D444D5C86F8C7FB4B /* PBXTargetDependency */,
+			);
+			name = ShoquizStickers;
+			productName = ShoquizStickers;
+			productReference = DDFFA87F304DB630005D0237 /* ShoquizStickers.app */;
+			productType = "com.apple.product-type.application.messages";
+		};
+		DDFFA881304DB630005D0237 /* ShoquizStickers StickerPackExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A091B304272C43109FEA85F /* Build configuration list for PBXNativeTarget "ShoquizStickers StickerPackExtension" */;
+			buildPhases = (
+				165776D4074B746251D8C3C7 /* Resources */,
+			);
+			buildRules = (
+			);
+			name = "ShoquizStickers StickerPackExtension";
+			productName = "ShoquizStickers StickerPackExtension";
+			productReference = DDFFA882304DB630005D0237 /* ShoquizStickers StickerPackExtension.appex */;
+			productType = "com.apple.product-type.app-extension.messages-sticker-pack";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5A6E2F4F4EF2453CDE564D70 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				ORGANIZATIONNAME = "";
+				TargetAttributes = {
+					DDB54CBF30B9DB0C00EC0157 = {
+						CreatedOnToolsVersion = 27.1;
+						SystemCapabilities = {
+							com.apple.AssociatedDomains = {
+								enabled = 1;
+							};
+						};
+					};
+					DDBB38A730B390C800001FC4 = {
+						CreatedOnToolsVersion = 27.1;
+						LastSwiftMigration = 2710;
+					};
+					DDBB38E830B3D28700001FC4 = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					DDC44B1230B30764001FBA2A = {
+						TestTargetID = DDEB9C6C2FDEBDAD00F07A03;
+					};
+					DDC44B1E30B3077E001FBA2A = {
+						TestTargetID = DDEB9C6C2FDEBDAD00F07A03;
+					};
+					DDEB9C6C2FDEBDAD00F07A03 = {
+						LastSwiftMigration = 2700;
+						SystemCapabilities = {
+							com.apple.AssociatedDomains = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = BD77F78F43708DD6B61BDC32 /* Build configuration list for PBXProject "Shoquiz NiOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				"es-US",
+			);
+			mainGroup = 6618BFD20D065694D7426251;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DDBF0A6330B35E3600164979 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
+			preferredProjectObjectVersion = 54;
+			productRefGroup = DDEB9C6E2FDEBDAD00F07A03 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DDEB9C6C2FDEBDAD00F07A03 /* Shoquiz */,
+				DDBB38A730B390C800001FC4 /* Shoquiz Watch App */,
+				DDBB38E830B3D28700001FC4 /* ShoquizeExtension */,
+				DDAD3F663035E27C00B35C06 /* ShoquizWidgetsExtension */,
+				DD88595D30485CAD002D75EB /* ShoquizNFilesFormat */,
+				DDFFA87E304DB630005D0237 /* ShoquizStickers */,
+				DDFFA881304DB630005D0237 /* ShoquizStickers StickerPackExtension */,
+				DDC44B1230B30764001FBA2A /* ShoquizUITests */,
+				DDC44B1E30B3077E001FBA2A /* ShoquizUnItTests */,
+				DDB54CBF30B9DB0C00EC0157 /* Shoquiz AC */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		165776D4074B746251D8C3C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				617D2D3A0F33DB1B36E38004 /* Stickers.xcstickers in Resources */,
+			);
+		};
+		2A3BBBE31BAE661164BA8694 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				7096C1A82F1FAF11EB6FFFF0 /* quiz.png in Resources */,
+			);
+		};
+		36419032EBA546F711F14521 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		40B88B2EA71B7704DFD65537 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				30FE6548F3325FEA6D048899 /* Stickers.xcstickers in Resources */,
+			);
+		};
+		5C0D5FF56CC2C6A2F518DB2E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		6A9368FA5D8147E3B2DB0ACA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		DDB54CBE30B9DB0C00EC0157 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		DDBB38A630B390C800001FC4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		DDBB38E730B3D28700001FC4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		DFB7607EBF4EC25A6154F69D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		8D364F34596250BF60AD05F8 /* Dequarintine App Bundle */ = {
+			isa = PBXShellScriptBuildPhase;
+			name = "Dequarintine App Bundle";
+			shellPath = /bin/sh;
+			shellScript = (
+				"xattr -cr \"${TARGET_BUILD_DIR}/${PRODUCT_NAME}.app\"",
+				"",
+			);
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		26518572FBFEA33746E03D40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		4EB57BE703CB34C74B864049 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		56E077F9CE9766E7E87281E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A8C72E04B62E9FCF5B95C2F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		CA7B68FF6BF414A8B8B77903 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		DDB54CBC30B9DB0C00EC0157 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		DDBB38A430B390C800001FC4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		DDBB38E530B3D28700001FC4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		108F158D96E1DA4C22DE1F16 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DDEB9C6C2FDEBDAD00F07A03 /* Shoquiz */;
+			targetProxy = 76A63C737950FFC6137227AC /* PBXContainerItemProxy */;
+		};
+		76621F2D444D5C86F8C7FB4B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DDFFA881304DB630005D0237 /* ShoquizStickers StickerPackExtension */;
+			targetProxy = F6C7E0825BE1A5F4D42780A6 /* PBXContainerItemProxy */;
+		};
+		CAE6EA52E9C3C0289BAAEE91 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DDEB9C6C2FDEBDAD00F07A03 /* Shoquiz */;
+			targetProxy = 592EB52B7007AC44C6F95493 /* PBXContainerItemProxy */;
+		};
+		DDB54CCB30B9DB0D00EC0157 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = DDB54CBF30B9DB0C00EC0157 /* Shoquiz AC */;
+			targetProxy = DDB54CCA30B9DB0D00EC0157 /* PBXContainerItemProxy */;
+		};
+		DDBB38C530B390C900001FC4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = DDBB38A730B390C800001FC4 /* Shoquiz Watch App */;
+			targetProxy = DDBB38C430B390C900001FC4 /* PBXContainerItemProxy */;
+		};
+		DDBB38F530B3D28900001FC4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DDBB38E830B3D28700001FC4 /* ShoquizeExtension */;
+			targetProxy = DDBB38F430B3D28900001FC4 /* PBXContainerItemProxy */;
+		};
+		F17D9FEA541DF2B86C269D74 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = DD88595D30485CAD002D75EB /* ShoquizNFilesFormat */;
+			targetProxy = A07A5884657A762594CF3ADB /* PBXContainerItemProxy */;
+		};
+		F2F0689F2CFF48547D87AC5D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = DDAD3F663035E27C00B35C06 /* ShoquizWidgetsExtension */;
+			targetProxy = 0233B73269B2CF4A84609723 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F206D8B6C90F36BC8BB13F1 /* Debug configuration for PBXProject "Shoquiz NiOS" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1774AC68B0730356F866DD34 /* Debug configuration for PBXNativeTarget "ShoquizUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ido.ios.ShoquizUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Shoquiz;
+			};
+			name = Debug;
+		};
+		2A541CFCC6A5D0A245C04F33 /* Release configuration for PBXNativeTarget "Shoquiz" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A10000000000000000000001 /* ShoquizBuild.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconClassic AppIconFlat AppIconPink AppIconS";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "$(SHOQUIZ_ENTITLEMENTS_FILE)";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Shoquiz NiOS/Shoquiz Mac.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MTX7C37G4R;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = YES;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Shoquiz-NiOS-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Calendar Data is needed for quiz planning";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Calendar Data is needed for quiz planning";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is needed to scan worksheets.";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Desktop is needed to save Shoquizzes.";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Documents is needed to save Shoquizzes.";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Downloads is needed to save Shoquizzes.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Shoquiz uses your local network to send and receive quizzes with nearby devices.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Shoquiz listens for your spoken quiz answers while a voice quiz is active.";
+				INFOPLIST_KEY_NSSiriUsageDescription = "conversation write later";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition turns your spoken quiz answers into text so Shoquiz can check them.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				INFOPLIST_PREPROCESS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Shoquiz\\ NiOS/servers/mcp/node_modules/@img/sharp-libvips-darwin-arm64/lib",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "iphone 12 preorder";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,6";
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Release;
+		};
+		387FCC3E74E65D64DFF799F3 /* Debug configuration for PBXNativeTarget "ShoquizStickers" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShoquizStickers/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_NSStickerSharingLevel = OS;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.stickers";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		54A854042982935DBF708267 /* Debug configuration for PBXNativeTarget "ShoquizNFilesFormat" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShoquizNFilesFormat/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShoquizNFilesFormat;
+				INFOPLIST_KEY_LSApplicationCategoryType = "<key>UTExportedTypeDeclarations</key>\n<array>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquiz</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquiz</string></array>\n        </dict>\n    </dict>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquizn</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquizn</string></array>\n        </dict>\n    </dict>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquizstudent</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Student Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquizstudent</string></array>\n        </dict>\n    </dict>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquizstudentn</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Student Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquizstudentn</string></array>\n        </dict>\n    </dict>\n</array>";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.ShoquizNFilesFormat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6E2E719FA0A52BE1AAEE1F7C /* Release configuration for PBXNativeTarget "ShoquizUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ido.ios.ShoquizUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Shoquiz;
+			};
+			name = Release;
+		};
+		72F8332769032858D8B82A4B /* Debug configuration for PBXNativeTarget "ShoquizUnItTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ido.ios.ShoquizUnItTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Shoquiz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Shoquiz";
+			};
+			name = Debug;
+		};
+		872ACBF61A0FE9CF4980ABE6 /* Release configuration for PBXProject "Shoquiz NiOS" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A2673681D7FAC82635F3514C /* Release configuration for PBXNativeTarget "ShoquizUnItTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ido.ios.ShoquizUnItTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Shoquiz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Shoquiz";
+			};
+			name = Release;
+		};
+		B84B6B408886603F19FA4B39 /* Release configuration for PBXNativeTarget "ShoquizStickers StickerPackExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ShoquizStickers StickerPackExtension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ShoquizStickers;
+				INFOPLIST_KEY_NSStickerSharingLevel = OS;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.stickers.StickerPackExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C503D9C16C5036C0924DF257 /* Release configuration for PBXNativeTarget "ShoquizStickers" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShoquizStickers/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_NSStickerSharingLevel = OS;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.stickers";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DDB54CCE30B9DB0D00EC0157 /* Debug configuration for PBXNativeTarget "Shoquiz AC" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Shoquiz AC/Shoquiz_AC.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Shoquiz AC/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.Clip";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DDB54CCF30B9DB0D00EC0157 /* Release configuration for PBXNativeTarget "Shoquiz AC" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Shoquiz AC/Shoquiz_AC.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Shoquiz AC/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.Clip";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DDBB38C830B390C900001FC4 /* Debug configuration for PBXNativeTarget "Shoquiz Watch App" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "ido.Shoquiz-NiOS";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		DDBB38C930B390C900001FC4 /* Release configuration for PBXNativeTarget "Shoquiz Watch App" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "Shoquiz Watch AppRelease.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "ido.Shoquiz-NiOS";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		DDBB38F830B3D28900001FC4 /* Debug configuration for PBXNativeTarget "ShoquizeExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Shoquize/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquize;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.watchkitapp.Shoquize";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		DDBB38F930B3D28900001FC4 /* Release configuration for PBXNativeTarget "ShoquizeExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ShoquizeExtensionRelease.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Shoquize/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquize;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.watchkitapp.Shoquize";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		E5C506B7C035067A06A39E8E /* Debug configuration for PBXNativeTarget "Shoquiz" */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A10000000000000000000001 /* ShoquizBuild.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconClassic AppIconFlat AppIconPink AppIconS";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				AUTOMATION_APPLE_EVENTS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "$(SHOQUIZ_ENTITLEMENTS_FILE)";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Shoquiz NiOS/Shoquiz Mac.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MTX7C37G4R;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = YES;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = YES;
+				ENABLE_RESOURCE_ACCESS_CAMERA = YES;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Shoquiz-NiOS-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Shoquiz;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Calendar Data is needed for quiz planning";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Calendar Data is needed for quiz planning";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is needed to scan worksheets.";
+				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "Desktop is needed to save Shoquizzes.";
+				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "Documents is needed to save Shoquizzes.";
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Downloads is needed to save Shoquizzes.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Shoquiz uses your local network to send and receive quizzes with nearby devices.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Shoquiz listens for your spoken quiz answers while a voice quiz is active.";
+				INFOPLIST_KEY_NSSiriUsageDescription = "conversation write later";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speech recognition turns your spoken quiz answers into text so Shoquiz can check them.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				INFOPLIST_PREPROCESS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Shoquiz\\ NiOS/servers/mcp/node_modules/@img/sharp-libvips-darwin-arm64/lib",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "iphone 12 preorder";
+				REGISTER_APP_GROUPS = YES;
+				RUNTIME_EXCEPTION_ALLOW_DYLD_ENVIRONMENT_VARIABLES = NO;
+				RUNTIME_EXCEPTION_ALLOW_JIT = NO;
+				RUNTIME_EXCEPTION_ALLOW_UNSIGNED_EXECUTABLE_MEMORY = NO;
+				RUNTIME_EXCEPTION_DEBUGGING_TOOL = NO;
+				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
+				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,6";
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Debug;
+		};
+		EEE44029C289B6A17C3636E3 /* Release configuration for PBXNativeTarget "ShoquizNFilesFormat" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShoquizNFilesFormat/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShoquizNFilesFormat;
+				INFOPLIST_KEY_LSApplicationCategoryType = "<key>UTExportedTypeDeclarations</key>\n<array>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquiz</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquiz</string></array>\n        </dict>\n    </dict>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquizn</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquizn</string></array>\n        </dict>\n    </dict>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquizstudent</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Student Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquizstudent</string></array>\n        </dict>\n    </dict>\n    <dict>\n        <key>UTTypeIdentifier</key>\n        <string>ido.Shoquiz-N.shoquizstudentn</string>\n        <key>UTTypeDescription</key>\n        <string>Shoquiz Student Quiz</string>\n        <key>UTTypeConformsTo</key>\n        <array><string>public.json</string></array>\n        <key>UTTypeTagSpecification</key>\n        <dict>\n            <key>public.filename-extension</key>\n            <array><string>shoquizstudentn</string></array>\n        </dict>\n    </dict>\n</array>";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.ShoquizNFilesFormat";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F1ECCA8163B8441DF1FC2C0C /* Debug configuration for PBXNativeTarget "ShoquizStickers StickerPackExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "ShoquizStickers StickerPackExtension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = ShoquizStickers;
+				INFOPLIST_KEY_NSStickerSharingLevel = OS;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.stickers.StickerPackExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F40AD836A7824E2900C35263 /* Debug configuration for PBXNativeTarget "ShoquizWidgetsExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ShoquizWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShoquizWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShoquizWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.ShoquizWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FEB7739D4654C787D4306260 /* Release configuration for PBXNativeTarget "ShoquizWidgetsExtension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ShoquizWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MTX7C37G4R;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShoquizWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ShoquizWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "ido.Shoquiz-NiOS.ShoquizWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21A67E3689F37181B93C344B /* Build configuration list for PBXNativeTarget "Shoquiz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5C506B7C035067A06A39E8E /* Debug configuration for PBXNativeTarget "Shoquiz" */,
+				2A541CFCC6A5D0A245C04F33 /* Release configuration for PBXNativeTarget "Shoquiz" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		5A7599D7B6C20BB856051461 /* Build configuration list for PBXNativeTarget "ShoquizUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1774AC68B0730356F866DD34 /* Debug configuration for PBXNativeTarget "ShoquizUITests" */,
+				6E2E719FA0A52BE1AAEE1F7C /* Release configuration for PBXNativeTarget "ShoquizUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		7DA5DEA41942CA3C5C3F9AAA /* Build configuration list for PBXNativeTarget "ShoquizUnItTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72F8332769032858D8B82A4B /* Debug configuration for PBXNativeTarget "ShoquizUnItTests" */,
+				A2673681D7FAC82635F3514C /* Release configuration for PBXNativeTarget "ShoquizUnItTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		8A091B304272C43109FEA85F /* Build configuration list for PBXNativeTarget "ShoquizStickers StickerPackExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1ECCA8163B8441DF1FC2C0C /* Debug configuration for PBXNativeTarget "ShoquizStickers StickerPackExtension" */,
+				B84B6B408886603F19FA4B39 /* Release configuration for PBXNativeTarget "ShoquizStickers StickerPackExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		99AE2DF2638D68CCA3C5AB95 /* Build configuration list for PBXNativeTarget "ShoquizNFilesFormat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54A854042982935DBF708267 /* Debug configuration for PBXNativeTarget "ShoquizNFilesFormat" */,
+				EEE44029C289B6A17C3636E3 /* Release configuration for PBXNativeTarget "ShoquizNFilesFormat" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		BC455FB9B4F5784877C5FFE6 /* Build configuration list for PBXNativeTarget "ShoquizWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F40AD836A7824E2900C35263 /* Debug configuration for PBXNativeTarget "ShoquizWidgetsExtension" */,
+				FEB7739D4654C787D4306260 /* Release configuration for PBXNativeTarget "ShoquizWidgetsExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		BD77F78F43708DD6B61BDC32 /* Build configuration list for PBXProject "Shoquiz NiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F206D8B6C90F36BC8BB13F1 /* Debug configuration for PBXProject "Shoquiz NiOS" */,
+				872ACBF61A0FE9CF4980ABE6 /* Release configuration for PBXProject "Shoquiz NiOS" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		DAA8B3145EED407AD6741525 /* Build configuration list for PBXNativeTarget "ShoquizStickers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				387FCC3E74E65D64DFF799F3 /* Debug configuration for PBXNativeTarget "ShoquizStickers" */,
+				C503D9C16C5036C0924DF257 /* Release configuration for PBXNativeTarget "ShoquizStickers" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		DDB54CCD30B9DB0D00EC0157 /* Build configuration list for PBXNativeTarget "Shoquiz AC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDB54CCE30B9DB0D00EC0157 /* Debug configuration for PBXNativeTarget "Shoquiz AC" */,
+				DDB54CCF30B9DB0D00EC0157 /* Release configuration for PBXNativeTarget "Shoquiz AC" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		DDBB38C730B390C900001FC4 /* Build configuration list for PBXNativeTarget "Shoquiz Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDBB38C830B390C900001FC4 /* Debug configuration for PBXNativeTarget "Shoquiz Watch App" */,
+				DDBB38C930B390C900001FC4 /* Release configuration for PBXNativeTarget "Shoquiz Watch App" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		DDBB38F730B3D28900001FC4 /* Build configuration list for PBXNativeTarget "ShoquizeExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDBB38F830B3D28900001FC4 /* Debug configuration for PBXNativeTarget "ShoquizeExtension" */,
+				DDBB38F930B3D28900001FC4 /* Release configuration for PBXNativeTarget "ShoquizeExtension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DDBF0A6330B35E3600164979 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.9.19;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DDBF0A6430B35E3600164979 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DDBF0A6330B35E3600164979 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5A6E2F4F4EF2453CDE564D70 /* Project object */;
+	validationLevel = 1;
+}

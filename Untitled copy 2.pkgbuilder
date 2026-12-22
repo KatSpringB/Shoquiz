@@ -1,0 +1,72 @@
+{
+  "installer" : {
+    "components" : [
+      {
+        "extraFiles" : [
+
+        ],
+        "files" : [
+          {
+            "destination" : "\/Library\/Application Support\/ShoquizStudent",
+            "source" : {
+              "relativeFilePath" : "Shoquiz Teacher.pyw"
+            },
+            "uid" : "qoykaiyscl"
+          },
+          {
+            "destination" : "\/Applications",
+            "source" : {
+              "relativeFilePath" : "Shoquiz Teacher.app"
+            },
+            "uid" : "ijhmkycovn"
+          }
+        ],
+        "name" : "Package",
+        "requireAdminPassword" : true,
+        "requireAfterInstall" : "none",
+        "requireAppsNotRunning" : [
+
+        ],
+        "uid" : "peufwurqrv"
+      }
+    ],
+    "conclusionContent" : {
+
+    },
+    "gatekeeperScheme" : "none",
+    "identifier" : "com.mickeygelb.shoquizteacher",
+    "licenseContent" : {
+      "en" : {
+        "absoluteFilePath" : "\/Users\/mickeygelb\/Downloads\/legalcode.txt"
+      }
+    },
+    "name" : "Shoquiz Teacher",
+    "options" : {
+      "allowedDestinations" : "anyDisk,startUpDisk,userFolder",
+      "architectures" : "all",
+      "installChoiceCustomization" : "always",
+      "minDiskSpace" : 10240,
+      "minOSVersion" : "10.13.0"
+    },
+    "readmeContent" : {
+
+    },
+    "suggestedFilePath" : "\/Users\/mickeygelb\/Documents\/squiz\/Shoquiz.pkg",
+    "uid" : "yndcxnbpoq",
+    "version" : "1",
+    "welcomeContent" : {
+      "en" : {
+        "relativeFilePath" : "IntroEN copy 2.txt"
+      }
+    },
+    "windowOptions" : {
+      "backgroundImageDimmed" : true,
+      "backgroundImageFile" : {
+        "absoluteFilePath" : "\/Users\/mickeygelb\/Downloads\/Pixel Tablet.png"
+      },
+      "backgroundImagePosition" : "left",
+      "backgroundImageScaling" : "tofit"
+    }
+  },
+  "version" : 1
+}

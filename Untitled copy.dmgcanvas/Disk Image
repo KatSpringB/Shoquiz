@@ -1,0 +1,69 @@
+{
+  "diskImage" : {
+    "autoopen" : true,
+    "background" : {
+      "color" : "{1.000000, 1.000000, 1.000000, 1.000000}",
+      "layoutObjects" : [
+        {
+          "bounds" : "{{0, -41}, {601, 442}}",
+          "filePath" : "\/Users\/mickeygelb\/Documents\/squiz\/Pixel Tablet Copy 2.png",
+          "identifier" : "Pixel Tablet Copy 2",
+          "image" : "nhduopbcnf",
+          "layoutObjectType" : "image",
+          "relativeFilePath" : "Pixel Tablet Copy 2.png",
+          "uid" : "nhduopbcnf"
+        }
+      ],
+      "type" : 1
+    },
+    "iconPreviewVisible" : false,
+    "iconSize" : 154,
+    "itemInfoVisible" : false,
+    "labelPosition" : 0,
+    "licenses" : [
+
+    ],
+    "nameFontSize" : 12,
+    "statusBarVisible" : false,
+    "suggestedDiskImageName" : "Shoquiz Student.dmg",
+    "toolbarVisible" : false,
+    "uid" : "zrelinbfsf",
+    "validationScheme" : 0,
+    "viewLayout" : 0,
+    "volumeIcon" : "volumeIcon",
+    "volumeName" : "Shoquiz",
+    "volumeSize" : 0,
+    "volumeSizeOption" : "Automatic",
+    "windowContentHeight" : 360,
+    "windowContents" : [
+      {
+        "filePath" : "\/Users\/mickeygelb\/Documents\/squiz\/python-3.12.0-macos11.pkg",
+        "iconSize" : 100,
+        "invisible" : false,
+        "isAnAlias" : false,
+        "location" : "{96, 180}",
+        "relativeFilePath" : "python-3.12.0-macos11.pkg"
+      },
+      {
+        "filePath" : "\/Users\/mickeygelb\/Documents\/squiz\/Shoquiz Student.pkg",
+        "iconSize" : 100,
+        "invisible" : false,
+        "isAnAlias" : false,
+        "location" : "{300, 180}",
+        "relativeFilePath" : "Shoquiz Student.pkg"
+      },
+      {
+        "filePath" : "\/Users\/mickeygelb\/Documents\/squiz\/Shoquiz Student Installer.pkg",
+        "iconSize" : 100,
+        "invisible" : false,
+        "isAnAlias" : false,
+        "location" : "{494, 180}",
+        "relativeFilePath" : "Shoquiz Student Installer.pkg"
+      }
+    ],
+    "windowContentWidth" : 600,
+    "windowLeft" : 200,
+    "windowTop" : 120
+  },
+  "version" : 4
+}

@@ -1,0 +1,33 @@
+{
+  "identifier" : "5A1D9C3E",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "6.00",
+      "familyShareable" : false,
+      "internalID" : "6F2B7A91C4",
+      "localizations" : [
+        {
+          "description" : "Unlock library backgrounds, custom app icons, accent colors, and more. One-time purchase.",
+          "displayName" : "Shoquiz+",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "ido.Shoquiz-NiOS.plus",
+      "referenceName" : "Shoquiz+",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
